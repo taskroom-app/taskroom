@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- 没有窗口的后台程序 -->
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TaskRoom.Watchdog</RootNamespace>
+    <AssemblyName>TaskRoom.Watchdog</AssemblyName>
+    <AssemblyTitle>TaskRoom Free watchdog</AssemblyTitle>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskRoom.Win32\TaskRoom.Win32.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskRoom.Localization\TaskRoom.Localization.csproj" />
+    <Using Include="TaskRoom.Localization" />
+    <Using Include="TaskRoom.Localization.Lang" Static="true" />
+  </ItemGroup>
+
+</Project>

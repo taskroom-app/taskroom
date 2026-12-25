@@ -1,0 +1,32 @@
+name: Build
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      # The runner also has newer SDKs, and without this file the newest one would be used.
+      - name: Use the .NET 10 SDK
+        run: dotnet new globaljson --sdk-version 10.0.100 --roll-forward latestFeature
+      - name: Build
+        run: dotnet build TaskRoom.slnx -c Release -nologo
+      - name: Test
+        run: dotnet run --project tests/TaskRoom.Tests -c Release

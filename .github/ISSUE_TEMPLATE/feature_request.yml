@@ -1,0 +1,19 @@
+name: Idea
+description: Suggest something that would make TaskRoom Free better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do, and what gets in the way?
+      description: The situation helps more than a finished solution. English or Chinese (可以用中文).
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like TaskRoom Free to do?
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?

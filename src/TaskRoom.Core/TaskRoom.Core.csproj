@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 项目模型和切换逻辑。不依赖 Win32，窗口操作通过 IWindowHost 接口进行，方便用假窗口做单元测试。 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>TaskRoom.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskRoom.Localization\TaskRoom.Localization.csproj" />
+    <Using Include="TaskRoom.Localization" />
+    <Using Include="TaskRoom.Localization.Lang" Static="true" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.{cs,xaml}]
+indent_size = 4
+
+[*.{csproj,props,slnx,yml,ps1,iss,manifest}]
+indent_size = 2
+
+# Two spaces at the end of a line can be a line break, and the end of a translation can matter.
+[{*.md,strings.txt}]
+trim_trailing_whitespace = false

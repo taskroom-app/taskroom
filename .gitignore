@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+# Test data (settings and logs of test runs)
+.data/
+.data-app/
+# Output of installer/build.ps1
+dist/

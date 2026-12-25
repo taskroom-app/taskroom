@@ -1,0 +1,2518 @@
+# 界面文字的翻译。每段一句：zh 是代码里写的中文（也是查找用的键，要和代码里一字不差），下面是各语言。
+# {0}、{1} 是程序填进去的内容，每种语言都要有，位置可以换。\n 是换行，\\ 是反斜杠。
+# 英语的单复数：{0} {0#window|windows}，第 0 个内容是 1 时用前一个，否则用后一个。
+# 改完运行 dotnet run --project tests/TaskRoom.Tests，漏翻的、对不上的会列出来。
+
+zh: （未设置）
+en: (not set)
+ja: （未設定）
+ko: (설정 안 됨)
+th: (ยังไม่ได้ตั้ง)
+
+zh: 托盘菜单里的「急救」
+en: “Rescue” in the tray menu
+ja: 通知領域メニューの「ウィンドウを戻す」
+ko: 트레이 메뉴의 ‘창 복구’
+th: “กู้คืนหน้าต่าง” ในเมนูถาดระบบ
+
+zh: （没有快捷键）
+en: (no hotkey)
+ja: （ショートカットなし）
+ko: (단축키 없음)
+th: (ไม่มีคีย์ลัด)
+
+zh: 按 {0} 在两个桌面之间来回切。
+en: Press {0} to switch back and forth between two desktops.
+ja: {0} で 2 つのデスクトップを行き来できます。
+ko: {0} 키로 두 데스크톱 사이를 오갈 수 있습니다.
+th: กด {0} เพื่อสลับไปมาระหว่างสองเดสก์ท็อป
+
+zh: 按 {0} 新建或切换桌面。
+en: Press {0} to create a desktop or switch to one.
+ja: {0} でデスクトップの作成と切り替えができます。
+ko: {0} 키로 데스크톱을 만들거나 전환할 수 있습니다.
+th: กด {0} เพื่อสร้างหรือสลับเดสก์ท็อป
+
+zh: 点任务栏右下角的托盘图标切换桌面。
+en: Click the tray icon at the right end of the taskbar to switch desktops.
+ja: タスクバー右端の通知領域のアイコンをクリックすると、デスクトップを切り替えられます。
+ko: 작업 표시줄 오른쪽 끝의 트레이 아이콘을 클릭하면 데스크톱을 전환할 수 있습니다.
+th: คลิกไอคอนที่ปลายขวาของแถบงานเพื่อสลับเดสก์ท็อป
+
+zh: 当前桌面：{0}
+en: Current desktop: {0}
+ja: 現在のデスクトップ：{0}
+ko: 현재 데스크톱: {0}
+th: เดสก์ท็อปปัจจุบัน: {0}
+
+zh: 方式：藏窗口（切换桌面时藏起别的桌面的窗口）
+en: Mode: hiding windows (switching desktops hides the windows of the others)
+ja: 方式：ウィンドウを隠す（切り替えると、ほかのデスクトップのウィンドウを隠します）
+ko: 방식: 창 숨기기(전환하면 다른 데스크톱의 창을 숨깁니다)
+th: วิธี: ซ่อนหน้าต่าง (เมื่อสลับ จะซ่อนหน้าต่างของเดสก์ท็อปอื่น)
+
+zh: 上次有 {0} 个窗口没有放回，已全部恢复。
+en: {0} {0#window was|windows were} left hidden last time. All restored.
+ja: 前回隠れたままだったウィンドウ {0} 個を、すべて元に戻しました。
+ko: 지난번에 숨겨진 채 남은 창 {0}개를 모두 되돌렸습니다.
+th: ครั้งก่อนมีหน้าต่างที่ยังซ่อนอยู่ {0} บาน กู้คืนทั้งหมดแล้ว
+
+zh: 桌面数据读取失败，已从空白开始（坏文件已改名保留）。{0}
+en: Couldn't read the desktop data, so it starts empty (the damaged file was renamed and kept). {0}
+ja: デスクトップのデータを読み込めなかったため、空の状態から始めます（壊れたファイルは名前を変えて残してあります）。{0}
+ko: 데스크톱 데이터를 읽지 못해 빈 상태로 시작합니다(손상된 파일은 이름을 바꿔 보관했습니다). {0}
+th: อ่านข้อมูลเดสก์ท็อปไม่ได้ จึงเริ่มใหม่จากว่าง (เปลี่ยนชื่อไฟล์ที่เสียและเก็บไว้แล้ว) {0}
+
+zh: TaskRoom Free 已启动
+en: TaskRoom Free is running
+ja: TaskRoom Free が起動しました
+ko: TaskRoom Free가 시작되었습니다
+th: TaskRoom Free ทำงานแล้ว
+
+zh: 当前桌面：「{0}」。
+en: Current desktop: “{0}”.
+ja: 現在のデスクトップ：「{0}」。
+ko: 현재 데스크톱: ‘{0}’.
+th: เดสก์ท็อปปัจจุบัน: “{0}”
+
+zh: 回到「{0}」，其他桌面的窗口已重新藏起。
+en: Back on “{0}”. The windows of the other desktops are hidden again.
+ja: 「{0}」に戻りました。ほかのデスクトップのウィンドウは再び隠しました。
+ko: ‘{0}’(으)로 돌아왔습니다. 다른 데스크톱의 창은 다시 숨겼습니다.
+th: กลับมาที่ “{0}” แล้ว หน้าต่างของเดสก์ท็อปอื่นถูกซ่อนไว้เหมือนเดิม
+
+zh: \n上次停在：{0}
+en: \nWhere you left off: {0}
+ja: \n前回の続き：{0}
+ko: \n지난번 멈춘 곳: {0}
+th: \nครั้งก่อนค้างไว้ที่: {0}
+
+zh: TaskRoom Free 已重启
+en: TaskRoom Free restarted
+ja: TaskRoom Free を再起動しました
+ko: TaskRoom Free를 다시 시작했습니다
+th: เริ่ม TaskRoom Free ใหม่แล้ว
+
+zh: 在所有桌面都显示
+en: shown on all desktops
+ja: すべてのデスクトップに表示
+ko: 모든 데스크톱에 표시
+th: แสดงบนทุกเดสก์ท็อป
+
+zh: 在「{0}」
+en: on “{0}”
+ja: 「{0}」にあります
+ko: ‘{0}’에 있음
+th: อยู่ที่ “{0}”
+
+zh: 来回切
+en: Switch back and forth
+ja: 行き来する
+ko: 오가기
+th: สลับไปมา
+
+zh: 上一个/下一个
+en: Previous/next
+ja: 前へ／次へ
+ko: 이전/다음
+th: ก่อนหน้า/ถัดไป
+
+zh: 按编号跳
+en: Jump by number
+ja: 番号で移動
+ko: 번호로 이동
+th: ไปตามหมายเลข
+
+zh: 只挪窗口
+en: Send window
+ja: ウィンドウだけ送る
+ko: 창만 보내기
+th: ส่งเฉพาะหน้าต่าง
+
+zh: 带窗口过去
+en: Take window along
+ja: ウィンドウと一緒に移動
+ko: 창과 함께 이동
+th: ย้ายไปพร้อมหน้าต่าง
+
+zh: 撤销挪窗口
+en: Undo move
+ja: 移動を元に戻す
+ko: 창 이동 취소
+th: เลิกทำการย้าย
+
+zh: 长按 Ctrl+Shift
+en: Hold Ctrl+Shift
+ja: Ctrl+Shift 長押し
+ko: Ctrl+Shift 길게 누르기
+th: กด Ctrl+Shift ค้าง
+
+zh: 角标
+en: Desktop label
+ja: ラベル
+ko: 데스크톱 라벨
+th: ป้ายชื่อ
+
+zh: 已把窗口移到「{0}」
+en: Window moved to “{0}”
+ja: ウィンドウを「{0}」に移動しました
+ko: 창을 ‘{0}’(으)로 옮겼습니다
+th: ย้ายหน้าต่างไปที่ “{0}” แล้ว
+
+zh: 切到那个桌面时它会出现。
+en: It appears when you switch to that desktop.
+ja: そのデスクトップに切り替えると表示されます。
+ko: 그 데스크톱으로 전환하면 나타납니다.
+th: หน้าต่างจะปรากฏเมื่อสลับไปเดสก์ท็อปนั้น
+
+zh: 窗口已归入「{0}」
+en: Window now belongs to “{0}”
+ja: ウィンドウは「{0}」のものになりました
+ko: 창이 이제 ‘{0}’에 속합니다
+th: หน้าต่างอยู่ใน “{0}” แล้ว
+
+zh: 但它暂时没能藏起来，下次切换桌面时会再试。
+en: It couldn't be hidden yet. TaskRoom Free tries again the next time you switch.
+ja: まだ隠せていません。次に切り替えるときにもう一度試します。
+ko: 아직 숨기지 못했습니다. 다음에 전환할 때 다시 시도합니다.
+th: แต่ยังซ่อนไม่ได้ จะลองอีกครั้งเมื่อสลับเดสก์ท็อปครั้งถัดไป
+
+zh: 已把 {0} 个窗口挪到新桌面「{1}」。
+en: Moved {0} {0#window|windows} to the new desktop “{1}”.
+ja: {0} 個のウィンドウを新しいデスクトップ「{1}」に移動しました。
+ko: 창 {0}개를 새 데스크톱 ‘{1}’(으)로 옮겼습니다.
+th: ย้าย {0} หน้าต่างไปเดสก์ท็อปใหม่ “{1}” แล้ว
+
+zh: 已把 {0} 个窗口挪到「{1}」。
+en: Moved {0} {0#window|windows} to “{1}”.
+ja: {0} 個のウィンドウを「{1}」に移動しました。
+ko: 창 {0}개를 ‘{1}’(으)로 옮겼습니다.
+th: ย้าย {0} หน้าต่างไปที่ “{1}” แล้ว
+
+zh: {0} 个跳过了（已关闭或设成了在所有桌面都显示）。
+en: Skipped {0} (closed, or shown on all desktops).
+ja: {0} 個はスキップしました（閉じられたか、すべてのデスクトップに表示する設定です）。
+ko: {0}개는 건너뛰었습니다(닫혔거나 모든 데스크톱에 표시하도록 설정됨).
+th: ข้าม {0} หน้าต่าง (ปิดไปแล้ว หรือตั้งให้แสดงบนทุกเดสก์ท็อป)
+
+zh: {0} 个 Windows 不让挪，留在了原来的桌面。
+en: Windows didn't allow moving {0}, so {0#it stays|they stay} on the original desktop.
+ja: {0} 個は Windows が移動を許可しないため、元のデスクトップに残っています。
+ko: {0}개는 Windows가 이동을 허용하지 않아 원래 데스크톱에 남아 있습니다.
+th: Windows ไม่ให้ย้าย {0} หน้าต่าง จึงยังอยู่ที่เดสก์ท็อปเดิม
+
+zh: {0} 个暂时没藏起来，下次切换桌面时会再试。
+en: {0} couldn't be hidden yet. TaskRoom Free tries again the next time you switch.
+ja: {0} 個はまだ隠せていません。次に切り替えるときにもう一度試します。
+ko: {0}개는 아직 숨기지 못했습니다. 다음에 전환할 때 다시 시도합니다.
+th: ยังซ่อน {0} หน้าต่างไม่ได้ จะลองอีกครั้งเมื่อสลับเดสก์ท็อปครั้งถัดไป
+
+zh: 隐藏记录无法读取，为了不丢窗口，这次没有藏任何窗口。
+en: The record of hidden windows can't be read. No windows were hidden, so none can get lost.
+ja: 隠したウィンドウの記録を読み込めません。ウィンドウを失わないよう、今回は何も隠していません。
+ko: 숨긴 창의 기록을 읽을 수 없습니다. 창을 잃지 않도록 이번에는 아무것도 숨기지 않았습니다.
+th: อ่านบันทึกหน้าต่างที่ซ่อนไม่ได้ ครั้งนี้จึงไม่ซ่อนหน้าต่างใด เพื่อไม่ให้หน้าต่างหาย
+
+zh: 「{0}」现在在所有桌面都显示。再按 Ctrl+P 取消。
+en: “{0}” is now shown on all desktops. Press Ctrl+P again to undo.
+ja: 「{0}」をすべてのデスクトップに表示します。もう一度 Ctrl+P を押すと解除します。
+ko: ‘{0}’을(를) 이제 모든 데스크톱에 표시합니다. Ctrl+P를 다시 누르면 취소됩니다.
+th: “{0}” แสดงบนทุกเดสก์ท็อปแล้ว กด Ctrl+P อีกครั้งเพื่อยกเลิก
+
+zh: 「{0}」现在在所有桌面都显示，切换桌面时不再藏它。再按 Ctrl+P 取消。
+en: “{0}” is now shown on all desktops and won't be hidden when you switch. Press Ctrl+P again to undo.
+ja: 「{0}」をすべてのデスクトップに表示し、切り替えても隠しません。もう一度 Ctrl+P を押すと解除します。
+ko: ‘{0}’을(를) 이제 모든 데스크톱에 표시하며, 전환해도 숨기지 않습니다. Ctrl+P를 다시 누르면 취소됩니다.
+th: “{0}” แสดงบนทุกเดสก์ท็อปแล้ว และจะไม่ถูกซ่อนเมื่อสลับ กด Ctrl+P อีกครั้งเพื่อยกเลิก
+
+zh: 「{0}」不再常显，它的窗口归入当前桌面「{1}」。
+en: “{0}” is no longer shown on all desktops. Its windows are now on the current desktop “{1}”.
+ja: 「{0}」の常時表示を解除しました。ウィンドウは現在のデスクトップ「{1}」に入りました。
+ko: ‘{0}’을(를) 더 이상 모든 데스크톱에 표시하지 않습니다. 창은 현재 데스크톱 ‘{1}’에 있습니다.
+th: “{0}” ไม่แสดงบนทุกเดสก์ท็อปแล้ว หน้าต่างอยู่ในเดสก์ท็อปปัจจุบัน “{1}”
+
+zh: 只有一个桌面
+en: You only have one desktop
+ja: デスクトップは 1 つだけです
+ko: 데스크톱이 하나뿐입니다
+th: มีเดสก์ท็อปเดียว
+
+zh: 先按 {0} 输入名字新建一个桌面，再用快捷键在桌面之间切换。
+en: Press {0}, type a name to create a desktop, then switch between them with hotkeys.
+ja: {0} を押して名前を入力し、デスクトップを作ってください。そのあとショートカットで切り替えられます。
+ko: {0} 키를 누르고 이름을 입력해 데스크톱을 만드세요. 그다음 단축키로 오갈 수 있습니다.
+th: กด {0} แล้วพิมพ์ชื่อเพื่อสร้างเดสก์ท็อป จากนั้นใช้คีย์ลัดสลับไปมาได้
+
+zh: 没有可带走的窗口
+en: No window to take along
+ja: 一緒に移動するウィンドウがありません
+ko: 함께 옮길 창이 없습니다
+th: ไม่มีหน้าต่างที่จะย้ายไปด้วย
+
+zh: 先点一下要带走的窗口，再按快捷键。
+en: Click the window you want to take along, then press the hotkey.
+ja: 一緒に移動するウィンドウをクリックしてから、ショートカットを押してください。
+ko: 함께 옮길 창을 클릭한 다음 단축키를 누르세요.
+th: คลิกหน้าต่างที่จะย้ายไปด้วยก่อน แล้วกดคีย์ลัด
+
+zh: 先按 {0} 输入名字新建一个桌面。
+en: Press {0} and type a name to create a desktop first.
+ja: まず {0} を押して名前を入力し、デスクトップを作ってください。
+ko: 먼저 {0} 키를 누르고 이름을 입력해 데스크톱을 만드세요.
+th: กด {0} แล้วพิมพ์ชื่อเพื่อสร้างเดสก์ท็อปก่อน
+
+zh: 这个窗口带不走
+en: This window can't come along
+ja: このウィンドウは移動できません
+ko: 이 창은 함께 옮길 수 없습니다
+th: ย้ายหน้าต่างนี้ไปด้วยไม่ได้
+
+zh: 它设成了在所有桌面都显示（或刚关掉）。
+en: It's set to show on all desktops (or was just closed).
+ja: すべてのデスクトップに表示する設定です（または、いま閉じられました）。
+ko: 모든 데스크톱에 표시하도록 설정되어 있습니다(또는 방금 닫혔습니다).
+th: ตั้งให้แสดงบนทุกเดสก์ท็อปไว้ (หรือเพิ่งปิดไป)
+
+zh: Windows 不让挪它（可能是用管理员身份运行的程序）。
+en: Windows doesn't allow moving it (it may be running as administrator).
+ja: Windows が移動を許可していません（管理者として実行中のプログラムかもしれません）。
+ko: Windows가 이동을 허용하지 않습니다(관리자 권한으로 실행 중인 프로그램일 수 있습니다).
+th: Windows ไม่ให้ย้าย (อาจเป็นโปรแกรมที่ทำงานในฐานะผู้ดูแลระบบ)
+
+zh: 已把窗口带到「{0}」
+en: Took the window to “{0}”
+ja: ウィンドウと一緒に「{0}」へ移動しました
+ko: 창과 함께 ‘{0}’(으)로 이동했습니다
+th: ย้ายไปที่ “{0}” พร้อมหน้าต่างแล้ว
+
+zh: 按 {0} 过去就能看到它。
+en: Press {0} to go there and see it.
+ja: {0} を押すと、移動先で確認できます。
+ko: {0} 키를 누르면 가서 볼 수 있습니다.
+th: กด {0} เพื่อไปดูที่นั่น
+
+zh: 没有可挪的窗口
+en: No window to move
+ja: 移動するウィンドウがありません
+ko: 옮길 창이 없습니다
+th: ไม่มีหน้าต่างให้ย้าย
+
+zh: 先点一下要挪的窗口，再按快捷键。
+en: Click the window you want to move, then press the hotkey.
+ja: 移動するウィンドウをクリックしてから、ショートカットを押してください。
+ko: 옮길 창을 클릭한 다음 단축키를 누르세요.
+th: คลิกหน้าต่างที่จะย้ายก่อน แล้วกดคีย์ลัด
+
+zh: {0}挪不走
+en: Can't move {0}
+ja: {0}を移動できません
+ko: {0}을(를) 옮길 수 없습니다
+th: ย้าย {0} ไม่ได้
+
+zh: {0}已归入「{1}」
+en: {0} now belongs to “{1}”
+ja: {0}は「{1}」のものになりました
+ko: {0}이(가) 이제 ‘{1}’에 속합니다
+th: {0} อยู่ใน “{1}” แล้ว
+
+zh: 已把{0}挪到「{1}」
+en: Moved {0} to “{1}”
+ja: {0}を「{1}」に移動しました
+ko: {0}을(를) ‘{1}’(으)로 옮겼습니다
+th: ย้าย {0} ไปที่ “{1}” แล้ว
+
+zh: 按 {0} 过去看。
+en: Press {0} to go there.
+ja: {0} を押すと移動先を見られます。
+ko: {0} 키를 누르면 가서 볼 수 있습니다.
+th: กด {0} เพื่อไปดู
+
+zh: 窗口
+en: the window
+ja: ウィンドウ
+ko: 창
+th: หน้าต่าง
+
+zh: 挪错了按 {0}。
+en: Wrong window? Press {0}.
+ja: 間違えたときは {0}。
+ko: 잘못 옮겼으면 {0}.
+th: ย้ายผิดให้กด {0}
+
+zh: {0}挪回了「{1}」
+en: Moved {0} back to “{1}”
+ja: {0}を「{1}」に戻しました
+ko: {0}을(를) ‘{1}’(으)로 되돌렸습니다
+th: ย้าย {0} กลับไปที่ “{1}” แล้ว
+
+zh: {0} 个窗口挪回了「{1}」
+en: Moved {0} {0#window|windows} back to “{1}”
+ja: {0} 個のウィンドウを「{1}」に戻しました
+ko: 창 {0}개를 ‘{1}’(으)로 되돌렸습니다
+th: ย้าย {0} หน้าต่างกลับไปที่ “{1}” แล้ว
+
+zh: 没有撤销
+en: Nothing was undone
+ja: 元に戻しませんでした
+ko: 취소하지 않았습니다
+th: ไม่ได้เลิกทำ
+
+zh: 上一次挪的窗口已经关掉，或者后来又挪过了。
+en: The window you moved last has been closed or moved again since.
+ja: 最後に移動したウィンドウは、閉じられたか、そのあと別の場所へ移動されています。
+ko: 마지막으로 옮긴 창이 닫혔거나 그 뒤에 다시 옮겨졌습니다.
+th: หน้าต่างที่ย้ายครั้งล่าสุดถูกปิดหรือถูกย้ายอีกครั้งไปแล้ว
+
+zh: 窗口原来所在的桌面已经删掉了。
+en: The desktop the window came from has been deleted.
+ja: 元のデスクトップはもう削除されています。
+ko: 창이 원래 있던 데스크톱이 삭제되었습니다.
+th: เดสก์ท็อปเดิมของหน้าต่างนี้ถูกลบไปแล้ว
+
+zh: 撤销不了
+en: Couldn't undo
+ja: 元に戻せません
+ko: 취소할 수 없습니다
+th: เลิกทำไม่ได้
+
+zh: Windows 不让挪那个窗口。
+en: Windows doesn't allow moving that window.
+ja: Windows がそのウィンドウの移動を許可していません。
+ko: Windows가 그 창의 이동을 허용하지 않습니다.
+th: Windows ไม่ให้ย้ายหน้าต่างนั้น
+
+zh: 没有可撤销的
+en: Nothing to undo
+ja: 元に戻すものがありません
+ko: 취소할 것이 없습니다
+th: ไม่มีอะไรให้เลิกทำ
+
+zh: 只能撤销 TaskRoom Free 挪过的窗口，TaskRoom Free 重启后就不记得了。
+en: Only moves made by TaskRoom Free can be undone, and they are forgotten when TaskRoom Free restarts.
+ja: 元に戻せるのは TaskRoom Free で移動したウィンドウだけです。TaskRoom Free を再起動すると記録は消えます。
+ko: TaskRoom Free로 옮긴 창만 취소할 수 있으며, TaskRoom Free를 다시 시작하면 기억하지 않습니다.
+th: เลิกทำได้เฉพาะหน้าต่างที่ย้ายด้วย TaskRoom Free และเมื่อเริ่ม TaskRoom Free ใหม่จะจำไม่ได้แล้ว
+
+zh: 已新建「{0}」
+en: Created “{0}”
+ja: 「{0}」を作成しました
+ko: ‘{0}’을(를) 만들었습니다
+th: สร้าง “{0}” แล้ว
+
+zh: 上次停在：{0}
+en: Where you left off: {0}
+ja: 前回の続き：{0}
+ko: 지난번 멈춘 곳: {0}
+th: ครั้งก่อนค้างไว้ที่: {0}
+
+zh: 这是个空桌面，现在打开的窗口都会归到这里。
+en: This desktop is empty. Windows you open now belong here.
+ja: 空のデスクトップです。これから開くウィンドウはここに入ります。
+ko: 빈 데스크톱입니다. 지금부터 여는 창은 여기에 속합니다.
+th: เดสก์ท็อปนี้ยังว่าง หน้าต่างที่เปิดจากนี้จะอยู่ที่นี่
+
+zh: 藏起 {0} 个窗口，显示 {1} 个
+en: Hid {0} {0#window|windows}, showed {1}
+ja: {0} 個のウィンドウを隠し、{1} 個を表示しました
+ko: 창 {0}개를 숨기고 {1}개를 표시했습니다
+th: ซ่อน {0} หน้าต่าง แสดง {1} หน้าต่าง
+
+zh: 有 {0} 个窗口没藏起来（程序可能正忙），暂时留在屏幕上，下次切换会再试。
+en: {0} {0#window|windows} couldn't be hidden (the program may be busy) and stay on screen for now. TaskRoom Free tries again on the next switch.
+ja: {0} 個のウィンドウを隠せませんでした（プログラムが処理中かもしれません）。しばらく画面に残り、次の切り替えでもう一度試します。
+ko: 창 {0}개를 숨기지 못했습니다(프로그램이 바쁠 수 있습니다). 잠시 화면에 남겨 두고 다음 전환 때 다시 시도합니다.
+th: ซ่อน {0} หน้าต่างไม่ได้ (โปรแกรมอาจกำลังทำงานอยู่) จะอยู่บนหน้าจอไปก่อน แล้วลองอีกครั้งเมื่อสลับครั้งถัดไป
+
+zh: 有 {0} 个窗口没显示出来。找不到时按 {1}。
+en: {0} {0#window|windows} didn't appear. If you can't find them, press {1}.
+ja: {0} 個のウィンドウを表示できませんでした。見つからないときは {1}。
+ko: 창 {0}개가 나타나지 않았습니다. 찾을 수 없으면 {1} 키를 누르세요.
+th: มี {0} หน้าต่างที่ไม่ปรากฏ ถ้าหาไม่เจอให้กด {1}
+
+zh: 没有藏起的窗口
+en: No hidden windows
+ja: 隠れたウィンドウはありません
+ko: 숨겨진 창이 없습니다
+th: ไม่มีหน้าต่างที่ซ่อนอยู่
+
+zh: 已放回 {0} 个窗口
+en: Restored {0} {0#window|windows}
+ja: {0} 個のウィンドウを戻しました
+ko: 창 {0}개를 되돌렸습니다
+th: กู้คืน {0} หน้าต่างแล้ว
+
+zh: TaskRoom Free 现在用 Windows 桌面，窗口不会被藏起：它们都在各自桌面的桌面上。按 Win+Tab 可以看到全部桌面和窗口。
+en: TaskRoom Free uses Windows desktops now, so windows are never hidden: each one is on its own desktop. Press Win+Tab to see all desktops and windows.
+ja: TaskRoom Free は Windows のデスクトップを使っているので、ウィンドウは隠れません。それぞれのデスクトップにあります。Win+Tab ですべてのデスクトップとウィンドウを確認できます。
+ko: TaskRoom Free는 Windows 데스크톱을 사용하므로 창을 숨기지 않습니다. 창은 각자의 데스크톱에 있습니다. Win+Tab을 누르면 모든 데스크톱과 창을 볼 수 있습니다.
+th: TaskRoom Free ใช้เดสก์ท็อปของ Windows จึงไม่ซ่อนหน้าต่าง ทุกหน้าต่างอยู่ในเดสก์ท็อปของตัวเอง กด Win+Tab เพื่อดูเดสก์ท็อปและหน้าต่างทั้งหมด
+
+zh: 所有窗口都在屏幕上。
+en: All windows are on screen.
+ja: すべてのウィンドウが画面に表示されています。
+ko: 모든 창이 화면에 있습니다.
+th: หน้าต่างทั้งหมดอยู่บนหน้าจอ
+
+zh: 它们还记得各自属于哪个桌面，再切换一次桌面就会重新整理。
+en: They still know which desktop they belong to. Switch desktops once and everything is sorted again.
+ja: どのデスクトップのものかは覚えています。もう一度切り替えると整理されます。
+ko: 어느 데스크톱에 속하는지는 기억하고 있습니다. 한 번 더 전환하면 다시 정리됩니다.
+th: หน้าต่างยังจำได้ว่าอยู่เดสก์ท็อปไหน สลับอีกครั้งก็จะเรียบร้อยเหมือนเดิม
+
+zh: 角标没有改成
+en: Couldn't change the desktop label
+ja: ラベルを変更できませんでした
+ko: 데스크톱 라벨을 바꾸지 못했습니다
+th: เปลี่ยนป้ายชื่อไม่ได้
+
+zh: 刚才哪个程序跳到了最前面…
+en: Which program just came to the front…
+ja: いま前面に出たプログラム…
+ko: 방금 앞으로 나온 프로그램…
+th: โปรแกรมที่เพิ่งขึ้นมาด้านหน้า…
+
+zh: 设置…
+en: Settings…
+ja: 設定…
+ko: 설정…
+th: การตั้งค่า…
+
+zh: 上手引导
+en: Quick tour
+ja: 使い方ガイド
+ko: 사용 안내
+th: แนะนำการใช้งาน
+
+zh: 打开数据文件夹
+en: Open data folder
+ja: データ フォルダーを開く
+ko: 데이터 폴더 열기
+th: เปิดโฟลเดอร์ข้อมูล
+
+zh: 退出
+en: Exit
+ja: 終了
+ko: 종료
+th: ออก
+
+zh: 退出（先放回所有窗口）
+en: Exit (restores all windows first)
+ja: 終了（先にすべてのウィンドウを戻します）
+ko: 종료(먼저 모든 창을 되돌림)
+th: ออก (กู้คืนทุกหน้าต่างก่อน)
+
+zh: 切换桌面…
+en: Switch desktop…
+ja: デスクトップを切り替える…
+ko: 데스크톱 전환…
+th: สลับเดสก์ท็อป…
+
+zh: 上一个桌面
+en: Previous desktop
+ja: 前のデスクトップ
+ko: 이전 데스크톱
+th: เดสก์ท็อปก่อนหน้า
+
+zh: 下一个桌面
+en: Next desktop
+ja: 次のデスクトップ
+ko: 다음 데스크톱
+th: เดสก์ท็อปถัดไป
+
+zh: 回到上一次的桌面
+en: Back to the last desktop
+ja: 直前のデスクトップに戻る
+ko: 직전 데스크톱으로 돌아가기
+th: กลับไปเดสก์ท็อปล่าสุด
+
+zh: 撤销上一次挪窗口
+en: Undo the last window move
+ja: 最後のウィンドウ移動を元に戻す
+ko: 마지막 창 이동 취소
+th: เลิกทำการย้ายหน้าต่างครั้งล่าสุด
+
+zh: 屏幕角标（长按 Ctrl+Shift）
+en: Desktop label (hold Ctrl+Shift)
+ja: デスクトップ名のラベル（Ctrl+Shift 長押し）
+ko: 데스크톱 라벨(Ctrl+Shift 길게 누르기)
+th: ป้ายชื่อเดสก์ท็อป (กด Ctrl+Shift ค้าง)
+
+zh: 屏幕角标
+en: Desktop label
+ja: デスクトップ名のラベル
+ko: 데스크톱 라벨
+th: ป้ายชื่อเดสก์ท็อป
+
+zh: 急救：放回所有窗口
+en: Rescue: restore all windows
+ja: ウィンドウを戻す：すべて表示
+ko: 창 복구: 모든 창 되돌리기
+th: กู้คืนหน้าต่าง: แสดงทั้งหมด
+
+zh: 开机自动启动
+en: Start with Windows
+ja: Windows の起動時に開始
+ko: Windows 시작 시 자동 실행
+th: เริ่มพร้อม Windows
+
+zh: 已关闭开机自动启动。
+en: TaskRoom Free no longer starts with Windows.
+ja: Windows の起動時に開始しないようにしました。
+ko: Windows 시작 시 자동 실행을 껐습니다.
+th: ปิดการเริ่มพร้อม Windows แล้ว
+
+zh: 已打开开机自动启动（原来登记的是另一个位置的 TaskRoom Free，已改成现在这个）。
+en: TaskRoom Free now starts with Windows. (Another copy of TaskRoom Free was registered before; it's this one now.)
+ja: Windows の起動時に開始するようにしました（別の場所の TaskRoom Free が登録されていたため、これに変更しました）。
+ko: Windows 시작 시 자동 실행을 켰습니다(다른 위치의 TaskRoom Free가 등록되어 있어 지금 이 프로그램으로 바꿨습니다).
+th: เปิดการเริ่มพร้อม Windows แล้ว (เดิมลงทะเบียน TaskRoom Free ที่อยู่ที่อื่นไว้ ตอนนี้เปลี่ยนเป็นตัวนี้แล้ว)
+
+zh: 已打开开机自动启动：登录 Windows 后 TaskRoom Free 会自己启动。
+en: TaskRoom Free now starts when you sign in to Windows.
+ja: Windows にサインインすると TaskRoom Free が自動で起動します。
+ko: Windows에 로그인하면 TaskRoom Free가 자동으로 시작됩니다.
+th: TaskRoom Free จะเริ่มเองเมื่อคุณลงชื่อเข้าใช้ Windows
+
+zh: 改不了开机启动设置：{0}
+en: Couldn't change the startup setting: {0}
+ja: 自動起動の設定を変更できません：{0}
+ko: 자동 실행 설정을 바꿀 수 없습니다: {0}
+th: เปลี่ยนการตั้งค่าการเริ่มอัตโนมัติไม่ได้: {0}
+
+zh: 设置文件
+en: Settings file
+ja: 設定ファイル
+ko: 설정 파일
+th: ไฟล์การตั้งค่า
+
+zh: 名字以 Hotkey 结尾的都是快捷键。改好后保存，再在设置界面点「重新加载」。
+en: Names ending in Hotkey are hotkeys. Save your changes, then click “Reload” in Settings.
+ja: 名前が Hotkey で終わるものがショートカットです。保存したら、設定画面の「再読み込み」をクリックしてください。
+ko: 이름이 Hotkey로 끝나는 항목이 단축키입니다. 저장한 다음 설정 창에서 ‘다시 불러오기’를 클릭하세요.
+th: ชื่อที่ลงท้ายด้วย Hotkey คือคีย์ลัด แก้แล้วบันทึก จากนั้นคลิก “โหลดใหม่” ในหน้าการตั้งค่า
+
+zh: 写法例如 Ctrl+Alt+Q、Ctrl+Alt+[、Win+Alt+J。可用的键：字母、数字、F1–F24、Space、Enter、[ ] , .、\\（文件里要写两个）、Left/Right/Up/Down、PageUp/PageDown。
+en: Write them like Ctrl+Alt+Q, Ctrl+Alt+[ or Win+Alt+J. Available keys: letters, digits, F1–F24, Space, Enter, [ ] , . \\ (write it twice in the file), Left/Right/Up/Down, PageUp/PageDown.
+ja: 書き方の例：Ctrl+Alt+Q、Ctrl+Alt+[、Win+Alt+J。使えるキー：英字、数字、F1–F24、Space、Enter、[ ] , .、\\（ファイルでは 2 つ書きます）、Left/Right/Up/Down、PageUp/PageDown。
+ko: 예: Ctrl+Alt+Q, Ctrl+Alt+[, Win+Alt+J. 쓸 수 있는 키: 영문자, 숫자, F1–F24, Space, Enter, [ ] , . \\(파일에는 두 번 씁니다), Left/Right/Up/Down, PageUp/PageDown.
+th: ตัวอย่าง: Ctrl+Alt+Q, Ctrl+Alt+[, Win+Alt+J ปุ่มที่ใช้ได้: ตัวอักษร ตัวเลข F1–F24 Space Enter [ ] , . \\ (ในไฟล์ต้องเขียนสองตัว) Left/Right/Up/Down PageUp/PageDown
+
+zh: 做不到
+en: That didn't work
+ja: できませんでした
+ko: 할 수 없습니다
+th: ทำไม่ได้
+
+zh: 隐藏记录无法读取
+en: The record of hidden windows can't be read
+ja: 隠したウィンドウの記録を読み込めません
+ko: 숨긴 창의 기록을 읽을 수 없습니다
+th: อ่านบันทึกหน้าต่างที่ซ่อนไม่ได้
+
+zh: 为了不丢窗口，这次没有藏任何窗口。
+en: No windows were hidden this time, so none can get lost.
+ja: ウィンドウを失わないよう、今回は何も隠していません。
+ko: 창을 잃지 않도록 이번에는 아무것도 숨기지 않았습니다.
+th: ครั้งนี้จึงไม่ซ่อนหน้าต่างใด เพื่อไม่ให้หน้าต่างหาย
+
+zh: 文件：{0}
+en: File: {0}
+ja: ファイル：{0}
+ko: 파일: {0}
+th: ไฟล์: {0}
+
+zh: 操作没有完成
+en: The action didn't finish
+ja: 操作を完了できませんでした
+ko: 작업을 끝내지 못했습니다
+th: ทำไม่สำเร็จ
+
+zh: 已经显示的窗口保持原样。窗口找不到时按 {0}。
+en: Windows already on screen stay as they are. If one is missing, press {0}.
+ja: 表示中のウィンドウはそのままです。見つからないウィンドウがあるときは {0}。
+ko: 화면에 있는 창은 그대로입니다. 찾을 수 없는 창이 있으면 {0} 키를 누르세요.
+th: หน้าต่างที่แสดงอยู่ยังเหมือนเดิม ถ้าหาหน้าต่างไม่เจอให้กด {0}
+
+zh: TaskRoom Free · 当前：{0}
+en: TaskRoom Free · Current: {0}
+ja: TaskRoom Free · 現在：{0}
+ko: TaskRoom Free · 현재: {0}
+th: TaskRoom Free · ปัจจุบัน: {0}
+
+zh: {0} 切换桌面
+en: {0} switches desktops
+ja: {0} で切り替え
+ko: {0} 키로 전환
+th: {0} เพื่อสลับเดสก์ท็อป
+
+zh: 点击切换桌面
+en: Click to switch desktops
+ja: クリックで切り替え
+ko: 클릭하여 전환
+th: คลิกเพื่อสลับเดสก์ท็อป
+
+zh: {0:HH:mm:ss}　{1}（之前是 {2}）
+en: {0:HH:mm:ss}  {1} (before: {2})
+ja: {0:HH:mm:ss}　{1}（その前は {2}）
+ko: {0:HH:mm:ss}  {1}(이전: {2})
+th: {0:HH:mm:ss}  {1} (ก่อนหน้า: {2})
+
+zh: 　← 你 {0:F0} 秒没碰键盘鼠标，多半是它自己跳出来的
+en:   ← you hadn't touched the keyboard or mouse for {0:F0} s, so it probably came up by itself
+ja: 　← {0:F0} 秒間キーボードもマウスも操作していないので、自分で前面に出たようです
+ko:   ← {0:F0}초 동안 키보드와 마우스를 쓰지 않았으므로 스스로 앞으로 나온 것 같습니다
+th:   ← คุณไม่ได้แตะแป้นพิมพ์หรือเมาส์มา {0:F0} วินาที น่าจะขึ้นมาเอง
+
+zh: 没有记录
+en: Nothing recorded
+ja: 記録がありません
+ko: 기록이 없습니다
+th: ไม่มีบันทึก
+
+zh: 在「设置…」里打开「记下哪个程序跳到最前面」，以后就能查。
+en: Turn on “Record which program comes to the front” in “Settings…” and you can check here next time.
+ja: 「設定…」で「前面に出たプログラムを記録する」をオンにすると、次から確認できます。
+ko: ‘설정…’에서 ‘앞으로 나온 프로그램 기록’을 켜면 다음부터 확인할 수 있습니다.
+th: เปิด “บันทึกว่าโปรแกรมใดขึ้นมาด้านหน้า” ใน “การตั้งค่า…” แล้วครั้งต่อไปจะตรวจดูได้
+
+zh: 最近跳到最前面的程序
+en: Programs that recently came to the front
+ja: 最近前面に出たプログラム
+ko: 최근 앞으로 나온 프로그램
+th: โปรแกรมที่ขึ้นมาด้านหน้าเมื่อเร็ว ๆ นี้
+
+zh: 还没有记录。
+en: Nothing recorded yet.
+ja: まだ記録がありません。
+ko: 아직 기록이 없습니다.
+th: ยังไม่มีบันทึก
+
+zh: 你正在打字或动鼠标时换的窗口，分不清是你点的还是它自己跳的。更早的记录在数据文件夹的 taskroom.log 里，找 front: 开头的行。
+en: If you were typing or moving the mouse, there's no telling whether you clicked it or it came up by itself. Older records are in taskroom.log in the data folder, on lines starting with front:.
+ja: 入力中やマウスの操作中に変わったものは、クリックしたのか自分で前面に出たのか区別できません。古い記録はデータ フォルダーの taskroom.log の front: で始まる行にあります。
+ko: 입력 중이거나 마우스를 움직이던 중에 바뀐 창은 직접 클릭한 것인지 스스로 나온 것인지 구분할 수 없습니다. 이전 기록은 데이터 폴더의 taskroom.log에서 front:로 시작하는 줄에 있습니다.
+th: ถ้าเปลี่ยนตอนที่คุณกำลังพิมพ์หรือขยับเมาส์ จะแยกไม่ออกว่าคุณคลิกเองหรือมันขึ้นมาเอง บันทึกเก่ากว่านี้อยู่ใน taskroom.log ในโฟลเดอร์ข้อมูล บรรทัดที่ขึ้นต้นด้วย front:
+
+zh: settings.json 写不进去。
+en: settings.json can't be written.
+ja: settings.json に書き込めません。
+ko: settings.json에 쓸 수 없습니다.
+th: เขียน settings.json ไม่ได้
+
+zh: 切换框
+en: Switcher
+ja: 切り替え画面
+ko: 전환 창
+th: หน้าต่างสลับ
+
+zh: 输入名字切换或新建桌面
+en: Type a name to switch to a desktop or create one
+ja: 名前を入力して、切り替えまたは新規作成
+ko: 이름을 입력해 데스크톱을 전환하거나 새로 만들기
+th: พิมพ์ชื่อเพื่อสลับหรือสร้างเดสก์ท็อป
+
+zh: 请点托盘图标打开切换框，或在设置里换一个
+en: Click the tray icon to open the switcher, or choose another key in Settings
+ja: 通知領域のアイコンをクリックして開くか、設定で別のキーを選んでください
+ko: 트레이 아이콘을 클릭해 전환 창을 열거나 설정에서 다른 키를 고르세요
+th: คลิกไอคอนในถาดระบบเพื่อเปิดหน้าต่างสลับ หรือเลือกปุ่มอื่นในการตั้งค่า
+
+zh: 回到上一次用的桌面，再按一次切回来
+en: Go to the desktop you used last; press again to come back
+ja: 直前に使ったデスクトップへ。もう一度押すと戻ります
+ko: 직전에 쓰던 데스크톱으로 이동. 다시 누르면 돌아옵니다
+th: ไปเดสก์ท็อปที่ใช้ล่าสุด กดอีกครั้งเพื่อกลับมา
+
+zh: 请打开切换框直接按 Enter
+en: Open the switcher and press Enter
+ja: 切り替え画面を開いて Enter を押してください
+ko: 전환 창을 열고 Enter를 누르세요
+th: เปิดหน้าต่างสลับแล้วกด Enter
+
+zh: 按顺序往前切一个
+en: Go to the one before, in order
+ja: 順番に 1 つ前へ
+ko: 순서대로 하나 앞으로
+th: ไปเดสก์ท็อปก่อนหน้าตามลำดับ
+
+zh: 请用托盘菜单
+en: Use the tray menu
+ja: 通知領域メニューを使ってください
+ko: 트레이 메뉴를 사용하세요
+th: ใช้เมนูถาดระบบ
+
+zh: 按顺序往后切一个
+en: Go to the one after, in order
+ja: 順番に 1 つ次へ
+ko: 순서대로 하나 뒤로
+th: ไปเดสก์ท็อปถัดไปตามลำดับ
+
+zh: 把当前窗口挪到上一次用的桌面，你留在原地
+en: Move the current window to the desktop you used last; you stay here
+ja: いまのウィンドウを直前のデスクトップへ送ります。自分は移動しません
+ko: 현재 창을 직전에 쓰던 데스크톱으로 보냅니다. 나는 이동하지 않습니다
+th: ส่งหน้าต่างปัจจุบันไปเดสก์ท็อปที่ใช้ล่าสุด โดยคุณอยู่ที่เดิม
+
+zh: 请用切换框里的 Shift+Enter
+en: Use Shift+Enter in the switcher
+ja: 切り替え画面で Shift+Enter を使ってください
+ko: 전환 창에서 Shift+Enter를 사용하세요
+th: ใช้ Shift+Enter ในหน้าต่างสลับ
+
+zh: 带窗口到上一个桌面
+en: Take window to the previous desktop
+ja: ウィンドウと一緒に前のデスクトップへ
+ko: 창과 함께 이전 데스크톱으로
+th: ไปเดสก์ท็อปก่อนหน้าพร้อมหน้าต่าง
+
+zh: 把当前窗口带过去，你也跟过去
+en: Move the current window there and go with it
+ja: いまのウィンドウと一緒に移動します
+ko: 현재 창과 함께 이동합니다
+th: ย้ายหน้าต่างปัจจุบันไปที่นั่น และคุณไปด้วย
+
+zh: 带窗口到下一个桌面
+en: Take window to the next desktop
+ja: ウィンドウと一緒に次のデスクトップへ
+ko: 창과 함께 다음 데스크톱으로
+th: ไปเดสก์ท็อปถัดไปพร้อมหน้าต่าง
+
+zh: 挪错了就按它，窗口回到原来的桌面
+en: Moved the wrong window? This puts it back
+ja: 間違えて移動したウィンドウを元のデスクトップに戻します
+ko: 잘못 옮긴 창을 원래 데스크톱으로 되돌립니다
+th: ย้ายผิดก็กดปุ่มนี้ หน้าต่างจะกลับไปเดสก์ท็อปเดิม
+
+zh: 请用托盘菜单里的「撤销上一次挪窗口」
+en: Use “Undo the last window move” in the tray menu
+ja: 通知領域メニューの「最後のウィンドウ移動を元に戻す」を使ってください
+ko: 트레이 메뉴의 ‘마지막 창 이동 취소’를 사용하세요
+th: ใช้ “เลิกทำการย้ายหน้าต่างครั้งล่าสุด” ในเมนูถาดระบบ
+
+zh: 急救
+en: Rescue
+ja: ウィンドウを戻す
+ko: 창 복구
+th: กู้คืนหน้าต่าง
+
+zh: 放回所有藏起的窗口
+en: Restore all hidden windows
+ja: 隠れたウィンドウをすべて戻します
+ko: 숨겨진 창을 모두 되돌립니다
+th: แสดงหน้าต่างที่ซ่อนอยู่ทั้งหมด
+
+zh: 请用托盘菜单里的「急救」
+en: Use “Rescue” in the tray menu
+ja: 通知領域メニューの「ウィンドウを戻す」を使ってください
+ko: 트레이 메뉴의 ‘창 복구’를 사용하세요
+th: ใช้ “กู้คืนหน้าต่าง” ในเมนูถาดระบบ
+
+zh: 「{0}」的快捷键都被其他程序占用了（{1}），{2}。
+en: All hotkeys for “{0}” are taken by other programs ({1}). {2}.
+ja: 「{0}」のショートカットは、すべてほかのプログラムが使っています（{1}）。{2}。
+ko: ‘{0}’의 단축키를 모두 다른 프로그램이 쓰고 있습니다({1}). {2}.
+th: คีย์ลัดของ “{0}” ถูกโปรแกรมอื่นใช้หมดแล้ว ({1}) {2}
+
+zh: 打开切换框的快捷键不能去掉，可以换一个。
+en: The switcher always needs a hotkey, but you can choose a different one.
+ja: 切り替え画面のショートカットはなくせません。別のキーには変えられます。
+ko: 전환 창의 단축키는 없앨 수 없지만 다른 키로 바꿀 수 있습니다.
+th: หน้าต่างสลับต้องมีคีย์ลัดเสมอ แต่เปลี่ยนเป็นปุ่มอื่นได้
+
+zh: 「{0}」已经在用 {1}，换一个。
+en: “{0}” already uses {1}. Try another.
+ja: {1} は「{0}」が使っています。別のキーにしてください。
+ko: ‘{0}’에서 이미 {1} 키를 쓰고 있습니다. 다른 키를 고르세요.
+th: “{0}” ใช้ {1} อยู่แล้ว ลองปุ่มอื่น
+
+zh: 「按编号跳」已经在用 {0}，换一个。
+en: “Jump by number” already uses {0}. Try another.
+ja: {0} は「番号で移動」が使っています。別のキーにしてください。
+ko: ‘번호로 이동’에서 이미 {0} 키를 쓰고 있습니다. 다른 키를 고르세요.
+th: “ไปตามหมายเลข” ใช้ {0} อยู่แล้ว ลองปุ่มอื่น
+
+zh: 在你的键盘上，{0} 是用来打字的，换一个。
+en: On your keyboard, {0} types a character. Try another.
+ja: お使いのキーボードでは {0} は文字の入力に使います。別のキーにしてください。
+ko: 이 키보드에서 {0} 키는 글자를 입력하는 데 쓰입니다. 다른 키를 고르세요.
+th: บนแป้นพิมพ์ของคุณ {0} ใช้พิมพ์ตัวอักษร ลองปุ่มอื่น
+
+zh: {0} 被别的程序占用了，换一个。
+en: {0} is taken by another program. Try another.
+ja: {0} はほかのプログラムが使っています。別のキーにしてください。
+ko: {0} 키는 다른 프로그램이 쓰고 있습니다. 다른 키를 고르세요.
+th: {0} ถูกโปรแกรมอื่นใช้อยู่ ลองปุ่มอื่น
+
+zh: settings.json 现在的内容有错。先点「打开设置文件」改好它，再来改设置。
+en: There's a mistake in settings.json. Click “Open settings file” and fix it first, then change settings here.
+ja: settings.json に誤りがあります。先に「設定ファイルを開く」で直してから、設定を変更してください。
+ko: settings.json에 오류가 있습니다. 먼저 ‘설정 파일 열기’로 고친 다음 설정을 바꾸세요.
+th: settings.json มีข้อผิดพลาด คลิก “เปิดไฟล์การตั้งค่า” เพื่อแก้ไขก่อน แล้วค่อยเปลี่ยนการตั้งค่า
+
+zh: settings.json 写不进去，这次没有改成。
+en: settings.json can't be written, so nothing was changed.
+ja: settings.json に書き込めないため、変更できませんでした。
+ko: settings.json에 쓸 수 없어 바꾸지 못했습니다.
+th: เขียน settings.json ไม่ได้ ครั้งนี้จึงไม่ได้เปลี่ยน
+
+zh: 要同时按住 Ctrl、Alt、Shift 里的至少两个，不然会抢掉别的程序的快捷键。
+en: Use at least two of Ctrl, Alt and Shift. Otherwise you'd take a hotkey away from other programs.
+ja: Ctrl、Alt、Shift のうち 2 つ以上を一緒に押してください。そうしないと、ほかのプログラムのショートカットを奪ってしまいます。
+ko: Ctrl, Alt, Shift 중 두 개 이상을 함께 누르세요. 그러지 않으면 다른 프로그램의 단축키를 빼앗게 됩니다.
+th: ต้องกด Ctrl, Alt, Shift พร้อมกันอย่างน้อยสองปุ่ม ไม่อย่างนั้นจะไปแย่งคีย์ลัดของโปรแกรมอื่น
+
+zh: settings.json 格式不对，先用默认设置。（{0}）
+en: settings.json isn't valid. Using the default settings for now. ({0})
+ja: settings.json の形式が正しくないため、既定の設定を使います。（{0}）
+ko: settings.json의 형식이 올바르지 않아 기본 설정을 사용합니다. ({0})
+th: รูปแบบของ settings.json ไม่ถูกต้อง ใช้ค่าเริ่มต้นไปก่อน ({0})
+
+zh: {0}（写法不对）
+en: {0} (not written correctly)
+ja: {0}（書き方が違います）
+ko: {0}(잘못된 형식)
+th: {0} (เขียนไม่ถูกต้อง)
+
+zh: TaskRoom Free 已经在运行，但现在没有回应。过几秒再点一次试试。\n\n它的图标在任务栏右下角的托盘里（可能收在 ^ 里面）。
+en: TaskRoom Free is already running but isn't responding right now. Try again in a few seconds.\n\nIts icon is at the right end of the taskbar (it may be behind the ^ arrow).
+ja: TaskRoom Free はすでに起動していますが、いま応答がありません。数秒待ってからもう一度試してください。\n\nアイコンはタスクバー右端の通知領域にあります（^ の中に隠れていることもあります）。
+ko: TaskRoom Free가 이미 실행 중이지만 지금 응답하지 않습니다. 몇 초 뒤에 다시 시도하세요.\n\n아이콘은 작업 표시줄 오른쪽 끝의 트레이에 있습니다(^ 안에 숨어 있을 수 있습니다).
+th: TaskRoom Free ทำงานอยู่แล้ว แต่ตอนนี้ยังไม่ตอบสนอง ลองอีกครั้งในไม่กี่วินาที\n\nไอคอนอยู่ที่ปลายขวาของแถบงาน (อาจซ่อนอยู่ใน ^)
+
+zh: 上次的隐藏记录无法读取，可能有窗口没能放回：\n{0}\n\n为了不丢窗口，TaskRoom Free 这次不会启动。请把这个文件发给开发者排查。
+en: The record of hidden windows from last time can't be read, so some windows may still be hidden:\n{0}\n\nTo avoid losing windows, TaskRoom Free won't start this time. Please send this file to the developer.
+ja: 前回隠したウィンドウの記録を読み込めないため、隠れたままのウィンドウがあるかもしれません：\n{0}\n\nウィンドウを失わないよう、今回は起動しません。このファイルを開発者に送ってください。
+ko: 지난번에 숨긴 창의 기록을 읽을 수 없어 되돌리지 못한 창이 있을 수 있습니다:\n{0}\n\n창을 잃지 않도록 이번에는 시작하지 않습니다. 이 파일을 개발자에게 보내 주세요.
+th: อ่านบันทึกหน้าต่างที่ซ่อนไว้ครั้งก่อนไม่ได้ อาจมีหน้าต่างที่ยังไม่ได้กู้คืน:\n{0}\n\nครั้งนี้ TaskRoom Free จะไม่เริ่มทำงาน เพื่อไม่ให้หน้าต่างหาย โปรดส่งไฟล์นี้ให้ผู้พัฒนา
+
+zh: TaskRoom Free 出错了，需要退出。\n\n已放回 {0} 个藏起的窗口。错误信息已写入日志。\n\n{1}
+en: Something went wrong and TaskRoom Free has to close.\n\nRestored {0} hidden {0#window|windows}. The error was written to the log.\n\n{1}
+ja: 問題が発生したため、TaskRoom Free を終了します。\n\n隠れていたウィンドウ {0} 個を戻しました。エラーはログに記録しました。\n\n{1}
+ko: 문제가 생겨 TaskRoom Free를 종료해야 합니다.\n\n숨겨진 창 {0}개를 되돌렸습니다. 오류는 로그에 기록했습니다.\n\n{1}
+th: เกิดปัญหาและ TaskRoom Free ต้องปิด\n\nกู้คืนหน้าต่างที่ซ่อนไว้ {0} บานแล้ว บันทึกข้อผิดพลาดไว้ในไฟล์บันทึกแล้ว\n\n{1}
+
+zh: {0} 被别的程序占用了，先用 {1}。
+en: {0} is taken by another program. Using {1} for now.
+ja: {0} はほかのプログラムが使っているため、{1} を使っています。
+ko: {0} 키는 다른 프로그램이 쓰고 있어 지금은 {1} 키를 씁니다.
+th: {0} ถูกโปรแกรมอื่นใช้อยู่ ตอนนี้ใช้ {1} แทน
+
+zh: 被别的程序占用了，现在用不了，换一个。
+en: Taken by another program and not working now. Try another.
+ja: ほかのプログラムが使っているため、いまは使えません。別のキーにしてください。
+ko: 다른 프로그램이 쓰고 있어 지금은 쓸 수 없습니다. 다른 키를 고르세요.
+th: ถูกโปรแกรมอื่นใช้อยู่ ตอนนี้ใช้ไม่ได้ ลองปุ่มอื่น
+
+zh: 不用
+en: Off
+ja: 使わない
+ko: 사용 안 함
+th: ไม่ใช้
+
+zh: 按新的快捷键…
+en: Press the new keys…
+ja: 新しいキーを押してください…
+ko: 새 키를 누르세요…
+th: กดคีย์ลัดใหม่…
+
+zh: 自动
+en: Automatic
+ja: 自動
+ko: 자동
+th: อัตโนมัติ
+
+zh: {0} 加数字 1–9，直接跳到第几个桌面。Word 和 WPS 在前面时让给它们
+en: {0} plus 1–9 jumps straight to that desktop. Word and WPS keep these keys while they're in front
+ja: {0} と数字 1–9 で、その番号のデスクトップへ。Word と WPS が前面にあるときは、そちらを優先します
+ko: {0}+숫자 1–9로 그 번호의 데스크톱으로 바로 이동합니다. Word와 WPS가 앞에 있을 때는 양보합니다
+th: {0} กับเลข 1–9 ไปเดสก์ท็อปหมายเลขนั้นทันที เมื่อ Word หรือ WPS อยู่ด้านหน้าจะให้ใช้ปุ่มนี้ก่อน
+
+zh: 按 Esc 取消
+en: Esc to cancel
+ja: Esc でキャンセル
+ko: Esc: 취소
+th: กด Esc เพื่อยกเลิก
+
+zh: 按 Esc 取消，按 Backspace 不用这个快捷键
+en: Esc to cancel, Backspace for no hotkey
+ja: Esc でキャンセル、Backspace で「使わない」
+ko: Esc: 취소, Backspace: 단축키 사용 안 함
+th: กด Esc เพื่อยกเลิก กด Backspace เพื่อไม่ใช้คีย์ลัดนี้
+
+zh: 这个键不能用。可以用字母、数字、F1–F24、方向键、[ ] \\ , . 这些。
+en: This key can't be used. Use letters, digits, F1–F24, arrow keys or [ ] \\ , .
+ja: このキーは使えません。英字、数字、F1–F24、方向キー、[ ] \\ , . が使えます。
+ko: 이 키는 쓸 수 없습니다. 영문자, 숫자, F1–F24, 방향키, [ ] \\ , . 를 쓸 수 있습니다.
+th: ใช้ปุ่มนี้ไม่ได้ ใช้ได้เฉพาะตัวอักษร ตัวเลข F1–F24 ปุ่มลูกศร และ [ ] \\ , .
+
+zh: 不用这个快捷键了。
+en: This hotkey is now off.
+ja: このショートカットは使わないようにしました。
+ko: 이 단축키를 사용하지 않습니다.
+th: ปิดคีย์ลัดนี้แล้ว
+
+zh: 改好了。不过不少程序自己也用这类组合，按下去它们就收不到了；带上 Ctrl+Alt 的更稳。
+en: Changed. Many programs use combinations like this themselves and won't receive it any more; one with Ctrl+Alt is safer.
+ja: 変更しました。ただし、この組み合わせは多くのプログラムも使っていて、そちらには届かなくなります。Ctrl+Alt を含めると安心です。
+ko: 바꿨습니다. 다만 이런 조합은 많은 프로그램이 직접 쓰므로 그 프로그램에는 전달되지 않습니다. Ctrl+Alt가 들어간 조합이 더 안전합니다.
+th: เปลี่ยนแล้ว แต่หลายโปรแกรมก็ใช้ปุ่มแบบนี้ และจะไม่ได้รับอีก ถ้ามี Ctrl+Alt จะปลอดภัยกว่า
+
+zh: 改好了，现在就能用。
+en: Changed. It works right away.
+ja: 変更しました。すぐに使えます。
+ko: 바꿨습니다. 바로 쓸 수 있습니다.
+th: เปลี่ยนแล้ว ใช้ได้ทันที
+
+zh: 再点一次，全部恢复默认
+en: Click again to reset them all
+ja: もう一度クリックすると、すべて既定に戻します
+ko: 한 번 더 클릭하면 모두 기본값으로
+th: คลิกอีกครั้งเพื่อคืนค่าเริ่มต้นทั้งหมด
+
+zh: 快捷键都恢复成默认的了。
+en: All hotkeys are back to the defaults.
+ja: ショートカットをすべて既定に戻しました。
+ko: 단축키를 모두 기본값으로 되돌렸습니다.
+th: คืนค่าคีย์ลัดทั้งหมดเป็นค่าเริ่มต้นแล้ว
+
+zh: 恢复默认快捷键
+en: Reset hotkeys
+ja: 既定のショートカットに戻す
+ko: 단축키 기본값 복원
+th: คืนค่าคีย์ลัดเริ่มต้น
+
+zh: 已经重新读取设置文件。
+en: Settings file reloaded.
+ja: 設定ファイルを読み込み直しました。
+ko: 설정 파일을 다시 불러왔습니다.
+th: โหลดไฟล์การตั้งค่าใหม่แล้ว
+
+zh: 当前：{0}
+en: Current: {0}
+ja: 現在：{0}
+ko: 현재: {0}
+th: ปัจจุบัน: {0}
+
+zh: 输入文字筛选窗口（按标题或程序名）
+en: Type to filter windows (by title or program)
+ja: 文字を入力してウィンドウを絞り込み（タイトルまたはプログラム名）
+ko: 입력하여 창 찾기(제목 또는 프로그램 이름)
+th: พิมพ์เพื่อกรองหน้าต่าง (ตามชื่อหรือโปรแกรม)
+
+zh: 输入新桌面名，或选下面已有的桌面
+en: Type a new desktop name, or choose one below
+ja: 新しいデスクトップ名を入力するか、下から選択
+ko: 새 데스크톱 이름을 입력하거나 아래에서 선택
+th: พิมพ์ชื่อเดสก์ท็อปใหม่ หรือเลือกจากด้านล่าง
+
+zh: 搜索或新建桌面
+en: Find or create a desktop
+ja: デスクトップを検索または新規作成
+ko: 데스크톱 검색 또는 새로 만들기
+th: ค้นหาหรือสร้างเดสก์ท็อป
+
+zh: 新建桌面「{0}」
+en: Create desktop “{0}”
+ja: デスクトップ「{0}」を作成
+ko: 데스크톱 ‘{0}’ 만들기
+th: สร้างเดสก์ท็อป “{0}”
+
+zh: 当前 · 
+en: Current · 
+ja: 現在 · 
+ko: 현재 · 
+th: ปัจจุบัน · 
+
+zh: 没有窗口
+en: no windows
+ja: ウィンドウなし
+ko: 창 없음
+th: ไม่มีหน้าต่าง
+
+zh: {0} 个窗口
+en: {0} {0#window|windows}
+ja: ウィンドウ {0} 個
+ko: 창 {0}개
+th: {0} หน้าต่าง
+
+zh: 当前桌面里没有可以挑的窗口。
+en: There are no windows to pick on this desktop.
+ja: このデスクトップには選べるウィンドウがありません。
+ko: 이 데스크톱에는 고를 창이 없습니다.
+th: เดสก์ท็อปนี้ไม่มีหน้าต่างให้เลือก
+
+zh: （无标题）
+en: (untitled)
+ja: （無題）
+ko: (제목 없음)
+th: (ไม่มีชื่อ)
+
+zh:  · 刚才在用
+en:  · just used
+ja:  · 直前に使用
+ko:  · 방금 사용
+th:  · เพิ่งใช้
+
+zh:  · 最小化
+en:  · minimized
+ja:  · 最小化
+ko:  · 최소화됨
+th:  · ย่ออยู่
+
+zh: 先用空格勾选窗口。
+en: Press Space to check some windows first.
+ja: 先に Space でウィンドウを選んでください。
+ko: 먼저 Space로 창을 선택하세요.
+th: กด Space เพื่อเลือกหน้าต่างก่อน
+
+zh: 输入一个桌面名。
+en: Type a desktop name.
+ja: デスクトップ名を入力してください。
+ko: 데스크톱 이름을 입력하세요.
+th: พิมพ์ชื่อเดสก์ท็อป
+
+zh: 当前桌面已经没有窗口了。
+en: No windows are left on this desktop.
+ja: このデスクトップにはもうウィンドウがありません。
+ko: 이 데스크톱에는 이제 창이 없습니다.
+th: เดสก์ท็อปนี้ไม่มีหน้าต่างเหลือแล้ว
+
+zh: 可以接着挑下一组，或按 Esc 返回。
+en: Pick more windows, or press Esc to go back.
+ja: 続けて選ぶか、Esc で戻ります。
+ko: 계속 고르거나 Esc를 눌러 돌아가세요.
+th: เลือกชุดต่อไปได้เลย หรือกด Esc เพื่อกลับ
+
+zh: 重命名「{0}」
+en: Rename “{0}”
+ja: 「{0}」の名前を変更
+ko: ‘{0}’ 이름 바꾸기
+th: เปลี่ยนชื่อ “{0}”
+
+zh: 确认
+en: OK
+ja: OK
+ko: 확인
+th: ตกลง
+
+zh: 取消
+en: Cancel
+ja: キャンセル
+ko: 취소
+th: ยกเลิก
+
+zh: 给「{0}」写留言
+en: Note for “{0}”
+ja: 「{0}」へのメモ
+ko: ‘{0}’에 메모 쓰기
+th: โน้ตของ “{0}”
+
+zh: 保存（清空后按 = 删除留言）
+en: Save (leave empty to delete the note)
+ja: 保存（空にするとメモを削除）
+ko: 저장(비우면 메모 삭제)
+th: บันทึก (ถ้าลบข้อความจนว่าง โน้ตจะถูกลบ)
+
+zh: 写下停在哪、下一步做什么。切回这个桌面时，留言会在屏幕右下角显示几秒。
+en: Write where you stopped and what comes next. When you switch back to this desktop, the note appears at the bottom right for a few seconds.
+ja: どこまで進んだか、次に何をするかを書いておきます。このデスクトップに戻ると、画面の右下に数秒表示されます。
+ko: 어디까지 했는지, 다음에 무엇을 할지 적어 두세요. 이 데스크톱으로 돌아오면 화면 오른쪽 아래에 몇 초 동안 표시됩니다.
+th: จดไว้ว่าทำถึงไหนและจะทำอะไรต่อ เมื่อกลับมาที่เดสก์ท็อปนี้ โน้ตจะแสดงที่มุมขวาล่างสองสามวินาที
+
+zh: 从「{0}」挑窗口，归为一个桌面
+en: Pick windows on “{0}” to put on one desktop
+ja: 「{0}」のウィンドウを選んで 1 つのデスクトップへ
+ko: ‘{0}’의 창을 골라 한 데스크톱으로 모으기
+th: เลือกหน้าต่างจาก “{0}” ไปรวมในเดสก์ท็อปเดียว
+
+zh: 从「{0}」挑窗口：已选 {1} 个
+en: Pick windows on “{0}”: {1} selected
+ja: 「{0}」のウィンドウ：{1} 個を選択中
+ko: ‘{0}’의 창 고르기: {1}개 선택됨
+th: เลือกหน้าต่างจาก “{0}”: เลือกแล้ว {1}
+
+zh: 空格
+en: Space
+ja: Space
+ko: Space
+th: Space
+
+zh: 勾选/取消
+en: Check/uncheck
+ja: 選択／解除
+ko: 선택/해제
+th: เลือก/ไม่เลือก
+
+zh: 下一步：选桌面
+en: Next: choose desktop
+ja: 次へ：デスクトップを選ぶ
+ko: 다음: 데스크톱 선택
+th: ถัดไป: เลือกเดสก์ท็อป
+
+zh: 返回
+en: Back
+ja: 戻る
+ko: 돌아가기
+th: กลับ
+
+zh: 勾选的窗口会挪到下一步选的桌面（Windows 桌面）上；你留在当前桌面，可以接着挑下一组。
+en: The checked windows move to the desktop you choose next. You stay here and can pick more.
+ja: 選んだウィンドウは、次に選ぶデスクトップへ移動します。自分はここに残り、続けて選べます。
+ko: 선택한 창은 다음에 고르는 데스크톱으로 옮겨집니다. 나는 여기에 남아 계속 고를 수 있습니다.
+th: หน้าต่างที่เลือกจะย้ายไปเดสก์ท็อปที่คุณเลือกในขั้นต่อไป คุณอยู่ที่เดิมและเลือกชุดต่อไปได้
+
+zh: 勾选的窗口会归到下一步选的桌面并藏起来；你留在当前桌面，可以接着挑下一组。
+en: The checked windows go to the desktop you choose next and are hidden. You stay here and can pick more.
+ja: 選んだウィンドウは、次に選ぶデスクトップに入り、隠れます。自分はここに残り、続けて選べます。
+ko: 선택한 창은 다음에 고르는 데스크톱에 속하고 숨겨집니다. 나는 여기에 남아 계속 고를 수 있습니다.
+th: หน้าต่างที่เลือกจะไปอยู่ในเดสก์ท็อปที่คุณเลือกในขั้นต่อไปและถูกซ่อน คุณอยู่ที่เดิมและเลือกชุดต่อไปได้
+
+zh: 把 {0} 个窗口归到哪个桌面？
+en: Put {0} {0#window|windows} on which desktop?
+ja: {0} 個のウィンドウをどのデスクトップへ？
+ko: 창 {0}개를 어느 데스크톱으로 옮길까요?
+th: จะให้ {0} หน้าต่างไปอยู่เดสก์ท็อปไหน
+
+zh: 返回重选窗口
+en: Back to the windows
+ja: ウィンドウの選択に戻る
+ko: 창 선택으로 돌아가기
+th: กลับไปเลือกหน้าต่าง
+
+zh: 输入新名字 = 新建桌面，或用 ↑↓ 选已有的桌面。
+en: Type a new name to create a desktop, or choose one with ↑↓.
+ja: 新しい名前を入力して作成するか、↑↓ で選んでください。
+ko: 새 이름을 입력해 만들거나 ↑↓로 기존 데스크톱을 선택하세요.
+th: พิมพ์ชื่อใหม่เพื่อสร้างเดสก์ท็อป หรือใช้ ↑↓ เลือกที่มีอยู่
+
+zh: 切换
+en: Switch
+ja: 切り替え
+ko: 전환
+th: สลับ
+
+zh: 把「{0}」移过去
+en: Move “{0}” there
+ja: 「{0}」をそこへ移動
+ko: ‘{0}’을(를) 그곳으로 옮기기
+th: ย้าย “{0}” ไปที่นั่น
+
+zh: 挑窗口归为桌面
+en: Pick windows for a desktop
+ja: ウィンドウを選んでまとめる
+ko: 창을 골라 모으기
+th: เลือกหน้าต่างไปรวมกัน
+
+zh: 当前窗口：{0}
+en: Current window: {0}
+ja: 現在のウィンドウ：{0}
+ko: 현재 창: {0}
+th: หน้าต่างปัจจุบัน: {0}
+
+zh: 当前窗口：无（桌面图标，或 TaskRoom Free 不管的窗口）
+en: Current window: none (the desktop, or a window TaskRoom Free doesn't manage)
+ja: 現在のウィンドウ：なし（デスクトップ、または TaskRoom Free の対象外）
+ko: 현재 창: 없음(바탕 화면 또는 TaskRoom Free가 관리하지 않는 창)
+th: หน้าต่างปัจจุบัน: ไม่มี (พื้นหลัง หรือหน้าต่างที่ TaskRoom Free ไม่ได้จัดการ)
+
+zh: 窗口找不到了？按 {0} 放回全部窗口。
+en: Can't find a window? Press {0} to restore them all.
+ja: ウィンドウが見つからないときは、{0} ですべて戻せます。
+ko: 창이 보이지 않나요? {0} 키를 누르면 모두 되돌립니다.
+th: หาหน้าต่างไม่เจอใช่ไหม กด {0} เพื่อกู้คืนทั้งหมด
+
+zh: 切换桌面
+en: Switch desktop
+ja: デスクトップの切り替え
+ko: 데스크톱 전환
+th: สลับเดสก์ท็อป
+
+zh: 收起
+en: Less
+ja: 簡易表示
+ko: 접기
+th: ย่อ
+
+zh: 全部按键
+en: All keys
+ja: すべてのキー
+ko: 모든 키
+th: ปุ่มทั้งหมด
+
+zh: 选择
+en: Select
+ja: 選択
+ko: 선택
+th: เลือก
+
+zh: 写留言
+en: Write note
+ja: メモを書く
+ko: 메모 쓰기
+th: เขียนโน้ต
+
+zh: 重命名
+en: Rename
+ja: 名前の変更
+ko: 이름 바꾸기
+th: เปลี่ยนชื่อ
+
+zh: 删除
+en: Delete
+ja: 削除
+ko: 삭제
+th: ลบ
+
+zh: 设置
+en: Settings
+ja: 設定
+ko: 설정
+th: การตั้งค่า
+
+zh: 关闭
+en: Close
+ja: 閉じる
+ko: 닫기
+th: ปิด
+
+zh: 取消「{0}」在所有桌面都显示
+en: Stop showing “{0}” on all desktops
+ja: 「{0}」の全デスクトップ表示を解除
+ko: ‘{0}’의 모든 데스크톱 표시 해제
+th: เลิกแสดง “{0}” บนทุกเดสก์ท็อป
+
+zh: 「{0}」在所有桌面都显示
+en: Show “{0}” on all desktops
+ja: 「{0}」をすべてのデスクトップに表示
+ko: ‘{0}’을(를) 모든 데스크톱에 표시
+th: แสดง “{0}” บนทุกเดสก์ท็อป
+
+zh: 先输入一个桌面名。
+en: Type a desktop name first.
+ja: 先にデスクトップ名を入力してください。
+ko: 먼저 데스크톱 이름을 입력하세요.
+th: พิมพ์ชื่อเดสก์ท็อปก่อน
+
+zh: 没有可移动的窗口。先切到要移动的窗口，再打开切换框。
+en: No window to move. Go to the window you want to move, then open the switcher.
+ja: 移動するウィンドウがありません。移動したいウィンドウに移ってから、切り替え画面を開いてください。
+ko: 옮길 창이 없습니다. 옮길 창으로 간 다음 전환 창을 여세요.
+th: ไม่มีหน้าต่างให้ย้าย ไปที่หน้าต่างที่จะย้ายก่อน แล้วเปิดหน้าต่างสลับ
+
+zh: 「{0}」设成了在所有桌面都显示，先按 Ctrl+P 取消再移动。
+en: “{0}” is set to show on all desktops. Press Ctrl+P to undo that, then move it.
+ja: 「{0}」はすべてのデスクトップに表示する設定です。Ctrl+P で解除してから移動してください。
+ko: ‘{0}’은(는) 모든 데스크톱에 표시하도록 설정되어 있습니다. Ctrl+P로 해제한 다음 옮기세요.
+th: “{0}” ตั้งให้แสดงบนทุกเดสก์ท็อป กด Ctrl+P เพื่อยกเลิกก่อน แล้วค่อยย้าย
+
+zh: 这个窗口已经在当前桌面里了。
+en: This window is already on the current desktop.
+ja: このウィンドウは、すでに現在のデスクトップにあります。
+ko: 이 창은 이미 현재 데스크톱에 있습니다.
+th: หน้าต่างนี้อยู่ในเดสก์ท็อปปัจจุบันแล้ว
+
+zh: 没有选中的窗口。先切到那个程序的窗口（例如微信），再打开切换框按 Ctrl+P。
+en: No window selected. Go to a window of that program (your mail, for example), then open the switcher and press Ctrl+P.
+ja: ウィンドウが選ばれていません。そのプログラム（メールなど）のウィンドウに移ってから、切り替え画面を開いて Ctrl+P を押してください。
+ko: 선택한 창이 없습니다. 그 프로그램(메일 등)의 창으로 간 다음 전환 창을 열고 Ctrl+P를 누르세요.
+th: ยังไม่ได้เลือกหน้าต่าง ไปที่หน้าต่างของโปรแกรมนั้น (เช่น อีเมล) ก่อน แล้วเปิดหน้าต่างสลับและกด Ctrl+P
+
+zh: 先选中一个桌面，再按 F2 重命名。
+en: Select a desktop first, then press F2 to rename it.
+ja: 先にデスクトップを選んでから、F2 で名前を変更してください。
+ko: 먼저 데스크톱을 선택한 다음 F2로 이름을 바꾸세요.
+th: เลือกเดสก์ท็อปก่อน แล้วกด F2 เพื่อเปลี่ยนชื่อ
+
+zh: 先选中一个桌面，再按 Ctrl+N 写留言。
+en: Select a desktop first, then press Ctrl+N to write a note.
+ja: 先にデスクトップを選んでから、Ctrl+N でメモを書いてください。
+ko: 먼저 데스크톱을 선택한 다음 Ctrl+N으로 메모를 쓰세요.
+th: เลือกเดสก์ท็อปก่อน แล้วกด Ctrl+N เพื่อเขียนโน้ต
+
+zh: 已重命名为「{0}」
+en: Renamed to “{0}”
+ja: 名前を「{0}」に変更しました
+ko: 이름을 ‘{0}’(으)로 바꿨습니다
+th: เปลี่ยนชื่อเป็น “{0}” แล้ว
+
+zh: 已删除「{0}」的留言
+en: Deleted the note for “{0}”
+ja: 「{0}」のメモを削除しました
+ko: ‘{0}’의 메모를 삭제했습니다
+th: ลบโน้ตของ “{0}” แล้ว
+
+zh: 已保存「{0}」的留言
+en: Saved the note for “{0}”
+ja: 「{0}」のメモを保存しました
+ko: ‘{0}’의 메모를 저장했습니다
+th: บันทึกโน้ตของ “{0}” แล้ว
+
+zh: 先选中一个桌面，再按 Ctrl+Del 删除。
+en: Select a desktop first, then press Ctrl+Del to delete it.
+ja: 先にデスクトップを選んでから、Ctrl+Del で削除してください。
+ko: 먼저 데스크톱을 선택한 다음 Ctrl+Del로 삭제하세요.
+th: เลือกเดสก์ท็อปก่อน แล้วกด Ctrl+Del เพื่อลบ
+
+zh: 不能删除当前桌面。先切到别的桌面，再删除它。
+en: You can't delete the current desktop. Switch to another one first.
+ja: 現在のデスクトップは削除できません。先に別のデスクトップへ切り替えてください。
+ko: 현재 데스크톱은 삭제할 수 없습니다. 먼저 다른 데스크톱으로 전환하세요.
+th: ลบเดสก์ท็อปปัจจุบันไม่ได้ สลับไปเดสก์ท็อปอื่นก่อนแล้วค่อยลบ
+
+zh: 它的 {0} 个窗口会显示出来，移到当前桌面，不会被关闭。
+en: Its {0} {0#window moves|windows move} to the current desktop and won't be closed.
+ja: {0} 個のウィンドウは現在のデスクトップへ移動します。閉じることはありません。
+ko: 창 {0}개는 닫히지 않고 현재 데스크톱으로 옮겨집니다.
+th: {0} หน้าต่างจะย้ายมาเดสก์ท็อปปัจจุบัน และจะไม่ถูกปิด
+
+zh: 再按一次 Ctrl+Del 删除「{0}」。{1}
+en: Press Ctrl+Del again to delete “{0}”. {1}
+ja: もう一度 Ctrl+Del を押すと「{0}」を削除します。{1}
+ko: Ctrl+Del을 다시 누르면 ‘{0}’을(를) 삭제합니다. {1}
+th: กด Ctrl+Del อีกครั้งเพื่อลบ “{0}” {1}
+
+zh: 已删除「{0}」。
+en: Deleted “{0}”.
+ja: 「{0}」を削除しました。
+ko: ‘{0}’을(를) 삭제했습니다.
+th: ลบ “{0}” แล้ว
+
+zh: 已删除「{0}」，{1} 个窗口移到了当前桌面。
+en: Deleted “{0}”. {1} {1#window|windows} moved to the current desktop.
+ja: 「{0}」を削除しました。{1} 個のウィンドウを現在のデスクトップに移動しました。
+ko: ‘{0}’을(를) 삭제했습니다. 창 {1}개를 현재 데스크톱으로 옮겼습니다.
+th: ลบ “{0}” แล้ว ย้าย {1} หน้าต่างมาเดสก์ท็อปปัจจุบันแล้ว
+
+zh: 测试模式下不切换桌面。
+en: Desktops aren't switched in test mode.
+ja: テスト モードではデスクトップを切り替えません。
+ko: 테스트 모드에서는 데스크톱을 전환하지 않습니다.
+th: โหมดทดสอบจะไม่สลับเดสก์ท็อป
+
+zh: Windows 桌面操作没有成功：{0}
+en: The Windows desktop action failed: {0}
+ja: Windows のデスクトップ操作に失敗しました：{0}
+ko: Windows 데스크톱 작업에 실패했습니다: {0}
+th: คำสั่งเดสก์ท็อปของ Windows ไม่สำเร็จ: {0}
+
+zh: 留言最多 300 个字。
+en: Notes can have up to 300 characters.
+ja: メモは 300 文字までです。
+ko: 메모는 300자까지 쓸 수 있습니다.
+th: โน้ตยาวได้ไม่เกิน 300 ตัวอักษร
+
+zh: 这个窗口不归 TaskRoom Free 管（例如桌面、任务栏或弹窗）。
+en: TaskRoom Free doesn't manage this window (for example the desktop, the taskbar or a pop-up).
+ja: このウィンドウは TaskRoom Free の対象外です（デスクトップ、タスク バー、ポップアップなど）。
+ko: TaskRoom Free가 관리하지 않는 창입니다(바탕 화면, 작업 표시줄, 팝업 등).
+th: TaskRoom Free ไม่ได้จัดการหน้าต่างนี้ (เช่น พื้นหลัง แถบงาน หรือป๊อปอัป)
+
+zh: {0} 设成了在所有桌面都显示，先取消常显再移动它。
+en: {0} is set to show on all desktops. Undo that before moving it.
+ja: {0} はすべてのデスクトップに表示する設定です。解除してから移動してください。
+ko: {0}은(는) 모든 데스크톱에 표시하도록 설정되어 있습니다. 해제한 다음 옮기세요.
+th: {0} ตั้งให้แสดงบนทุกเดสก์ท็อป ยกเลิกก่อนแล้วค่อยย้าย
+
+zh: Windows 不允许把这个窗口挪到别的桌面。
+en: Windows doesn't allow moving this window to another desktop.
+ja: Windows がこのウィンドウの移動を許可していません。
+ko: Windows가 이 창을 다른 데스크톱으로 옮기는 것을 허용하지 않습니다.
+th: Windows ไม่ให้ย้ายหน้าต่างนี้ไปเดสก์ท็อปอื่น
+
+zh: 原来的 {0} 个桌面变成了 Windows 桌面。
+en: Your {0} {0#desktop is|desktops are} now Windows desktops.
+ja: これまでの {0} 個のデスクトップを Windows のデスクトップにしました。
+ko: 기존 데스크톱 {0}개를 Windows 데스크톱으로 바꿨습니다.
+th: เปลี่ยน {0} เดสก์ท็อปเดิมให้เป็นเดสก์ท็อปของ Windows แล้ว
+
+zh: {0} 个窗口挪到了各自的桌面。
+en: {0} {0#window was moved to its|windows were moved to their own} desktop.
+ja: {0} 個のウィンドウをそれぞれのデスクトップに移動しました。
+ko: 창 {0}개를 각자의 데스크톱으로 옮겼습니다.
+th: ย้าย {0} หน้าต่างไปเดสก์ท็อปของตัวเองแล้ว
+
+zh: 按 Win+Tab 可以看到全部桌面。
+en: Press Win+Tab to see all desktops.
+ja: Win+Tab ですべてのデスクトップを確認できます。
+ko: Win+Tab을 누르면 모든 데스크톱을 볼 수 있습니다.
+th: กด Win+Tab เพื่อดูเดสก์ท็อปทั้งหมด
+
+zh: 桌面 {0}
+en: Desktop {0}
+ja: デスクトップ {0}
+ko: 데스크톱 {0}
+th: เดสก์ท็อป {0}
+
+zh: 这个桌面已经不存在了（可能在任务视图里被关掉了）。
+en: This desktop no longer exists (it may have been closed in Task View).
+ja: このデスクトップはもうありません（タスク ビューで閉じられた可能性があります）。
+ko: 이 데스크톱은 이제 없습니다(작업 보기에서 닫혔을 수 있습니다).
+th: ไม่มีเดสก์ท็อปนี้แล้ว (อาจถูกปิดในมุมมองงาน)
+
+zh: 桌面名不能为空。
+en: The desktop needs a name.
+ja: デスクトップ名を入力してください。
+ko: 데스크톱 이름을 입력하세요.
+th: ต้องใส่ชื่อเดสก์ท็อป
+
+zh: 桌面名太长了，最多 60 个字。
+en: That name is too long. Up to 60 characters.
+ja: 名前が長すぎます。60 文字までです。
+ko: 이름이 너무 깁니다. 60자까지 쓸 수 있습니다.
+th: ชื่อยาวเกินไป ใส่ได้ไม่เกิน 60 ตัวอักษร
+
+zh: 已经有叫「{0}」的桌面了。
+en: There's already a desktop called “{0}”.
+ja: 「{0}」という名前のデスクトップがすでにあります。
+ko: ‘{0}’(이)라는 데스크톱이 이미 있습니다.
+th: มีเดสก์ท็อปชื่อ “{0}” อยู่แล้ว
+
+zh: {0} 无法读取：{1}
+en: {0} can't be read: {1}
+ja: {0} を読み込めません：{1}
+ko: {0}을(를) 읽을 수 없습니다: {1}
+th: อ่าน {0} ไม่ได้: {1}
+
+zh: 默认
+en: Main
+ja: メイン
+ko: 기본
+th: หลัก
+
+zh: 这个桌面已经不存在了。
+en: This desktop no longer exists.
+ja: このデスクトップはもうありません。
+ko: 이 데스크톱은 이제 없습니다.
+th: ไม่มีเดสก์ท็อปนี้แล้ว
+
+zh: 没有藏起的窗口，所有窗口都在屏幕上。
+en: No windows are hidden. They're all on screen.
+ja: 隠れたウィンドウはありません。すべて画面に表示されています。
+ko: 숨겨진 창이 없습니다. 모두 화면에 있습니다.
+th: ไม่มีหน้าต่างที่ซ่อนอยู่ ทุกหน้าต่างอยู่บนหน้าจอ
+
+zh: 已放回 {0} 个窗口。
+en: Restored {0} {0#window|windows}.
+ja: {0} 個のウィンドウを戻しました。
+ko: 창 {0}개를 되돌렸습니다.
+th: กู้คืน {0} หน้าต่างแล้ว
+
+zh: 已放回 {0} 个窗口，还有 {1} 个没能放回（程序可能没响应），稍后再运行一次试试。
+en: Restored {0} {0#window|windows}; {1} couldn't be restored (the program may not be responding). Run this again in a moment.
+ja: {0} 個のウィンドウを戻しました。{1} 個は戻せませんでした（プログラムが応答していない可能性があります）。少し待ってからもう一度実行してください。
+ko: 창 {0}개를 되돌렸습니다. {1}개는 되돌리지 못했습니다(프로그램이 응답하지 않을 수 있습니다). 잠시 뒤 다시 실행하세요.
+th: กู้คืน {0} หน้าต่างแล้ว ยังเหลืออีก {1} หน้าต่างที่กู้คืนไม่ได้ (โปรแกรมอาจไม่ตอบสนอง) รอสักครู่แล้วเปิดอีกครั้ง
+
+zh: TaskRoom Free 意外退出了，已放回 {0} 个藏起的窗口。\n\n重新打开 TaskRoom Free 后，窗口会回到原来的桌面。
+en: TaskRoom Free closed unexpectedly. Restored {0} hidden {0#window|windows}.\n\nWhen you open TaskRoom Free again, the windows go back to their desktops.
+ja: TaskRoom Free が予期せず終了しました。隠れていたウィンドウ {0} 個を戻しました。\n\nTaskRoom Free をもう一度開くと、ウィンドウは元のデスクトップに戻ります。
+ko: TaskRoom Free가 예기치 않게 종료되었습니다. 숨겨진 창 {0}개를 되돌렸습니다.\n\nTaskRoom Free를 다시 열면 창이 원래 데스크톱으로 돌아갑니다.
+th: TaskRoom Free ปิดไปโดยไม่คาดคิด กู้คืนหน้าต่างที่ซ่อนไว้ {0} บานแล้ว\n\nเมื่อเปิด TaskRoom Free อีกครั้ง หน้าต่างจะกลับไปเดสก์ท็อปเดิม
+
+zh: TaskRoom Free 意外退出了。已放回 {0} 个窗口，还有 {1} 个没能放回（程序可能没响应）。\n\n重新打开 TaskRoom Free 时会再试一次。
+en: TaskRoom Free closed unexpectedly. Restored {0} {0#window|windows}; {1} couldn't be restored (the program may not be responding).\n\nTaskRoom Free tries again when you open it.
+ja: TaskRoom Free が予期せず終了しました。{0} 個のウィンドウを戻しました。{1} 個は戻せませんでした（プログラムが応答していない可能性があります）。\n\nTaskRoom Free を開いたときにもう一度試します。
+ko: TaskRoom Free가 예기치 않게 종료되었습니다. 창 {0}개를 되돌렸고 {1}개는 되돌리지 못했습니다(프로그램이 응답하지 않을 수 있습니다).\n\nTaskRoom Free를 다시 열 때 한 번 더 시도합니다.
+th: TaskRoom Free ปิดไปโดยไม่คาดคิด กู้คืน {0} หน้าต่างแล้ว ยังเหลืออีก {1} หน้าต่างที่กู้คืนไม่ได้ (โปรแกรมอาจไม่ตอบสนอง)\n\nTaskRoom Free จะลองอีกครั้งเมื่อเปิดใหม่
+
+zh: 隐藏记录无法读取，可能有窗口没能放回。请把数据文件夹里的 hidden-windows.json 发给开发者排查。
+en: The record of hidden windows can't be read, so some windows may still be hidden. Please send hidden-windows.json from the data folder to the developer.
+ja: 隠したウィンドウの記録を読み込めないため、隠れたままのウィンドウがあるかもしれません。データ フォルダーの hidden-windows.json を開発者に送ってください。
+ko: 숨긴 창의 기록을 읽을 수 없어 되돌리지 못한 창이 있을 수 있습니다. 데이터 폴더의 hidden-windows.json을 개발자에게 보내 주세요.
+th: อ่านบันทึกหน้าต่างที่ซ่อนไม่ได้ อาจมีหน้าต่างที่ยังไม่ได้กู้คืน โปรดส่ง hidden-windows.json ในโฟลเดอร์ข้อมูลให้ผู้พัฒนา
+
+zh: TaskRoom Free 看护进程
+en: TaskRoom Free watchdog
+ja: TaskRoom Free 見守りプロセス
+ko: TaskRoom Free 감시 프로세스
+th: ตัวเฝ้าดูแล TaskRoom Free
+
+zh: 隐藏记录无法读取：{0}
+en: The record of hidden windows can't be read: {0}
+ja: 隠したウィンドウの記録を読み込めません：{0}
+ko: 숨긴 창의 기록을 읽을 수 없습니다: {0}
+th: อ่านบันทึกหน้าต่างที่ซ่อนไม่ได้: {0}
+
+zh: 隐藏记录正被其他 TaskRoom Free 进程占用。
+en: Another TaskRoom Free process is using the record of hidden windows.
+ja: 隠したウィンドウの記録を、別の TaskRoom Free が使っています。
+ko: 다른 TaskRoom Free 프로세스가 숨긴 창의 기록을 쓰고 있습니다.
+th: TaskRoom Free อีกตัวกำลังใช้บันทึกหน้าต่างที่ซ่อนอยู่
+
+zh: Windows 桌面接口没有响应。
+en: The Windows desktop interface didn't respond.
+ja: Windows のデスクトップ機能から応答がありません。
+ko: Windows 데스크톱 기능이 응답하지 않습니다.
+th: ระบบเดสก์ท็อปของ Windows ไม่ตอบสนอง
+
+zh: 还不认识这个 Windows 版本（{0}）的桌面接口。
+en: TaskRoom Free doesn't know the desktop interface of this version of Windows ({0}) yet.
+ja: この Windows のバージョン（{0}）のデスクトップ機能には、まだ対応していません。
+ko: 이 Windows 버전({0})의 데스크톱 기능은 아직 지원하지 않습니다.
+th: TaskRoom Free ยังไม่รู้จักระบบเดสก์ท็อปของ Windows รุ่นนี้ ({0})
+
+zh: 拿不到 Windows 桌面接口（0x{0:X8}）。
+en: The Windows desktop interface isn't available (0x{0:X8}).
+ja: Windows のデスクトップ機能を利用できません（0x{0:X8}）。
+ko: Windows 데스크톱 기능을 쓸 수 없습니다(0x{0:X8}).
+th: ใช้ระบบเดสก์ท็อปของ Windows ไม่ได้ (0x{0:X8})
+
+zh: 桌面接口读出的数据自相矛盾（数量 {0}，列表 {1}）。
+en: The desktop interface returned contradictory data (count {0}, list {1}).
+ja: デスクトップ機能のデータに矛盾があります（個数 {0}、一覧 {1}）。
+ko: 데스크톱 기능의 데이터가 서로 맞지 않습니다(개수 {0}, 목록 {1}).
+th: ข้อมูลจากระบบเดสก์ท็อปขัดแย้งกัน (จำนวน {0} รายการ {1})
+
+zh: 桌面接口读出的桌面列表和 Windows 的记录对不上。
+en: The desktop list from the interface doesn't match Windows' own record.
+ja: デスクトップの一覧が Windows の記録と一致しません。
+ko: 데스크톱 목록이 Windows의 기록과 맞지 않습니다.
+th: รายชื่อเดสก์ท็อปไม่ตรงกับบันทึกของ Windows
+
+zh: 桌面接口读出的当前桌面和 Windows 的记录对不上。
+en: The current desktop from the interface doesn't match Windows' own record.
+ja: 現在のデスクトップが Windows の記録と一致しません。
+ko: 현재 데스크톱이 Windows의 기록과 맞지 않습니다.
+th: เดสก์ท็อปปัจจุบันไม่ตรงกับบันทึกของ Windows
+
+zh: 桌面接口核对失败（0x{0:X8}）。
+en: Checking the desktop interface failed (0x{0:X8}).
+ja: デスクトップ機能の確認に失敗しました（0x{0:X8}）。
+ko: 데스크톱 기능을 확인하지 못했습니다(0x{0:X8}).
+th: ตรวจสอบระบบเดสก์ท็อปไม่สำเร็จ (0x{0:X8})
+
+zh: 命令行控制（taskroomctl）不可用，快捷键和托盘不受影响。
+en: Command-line control (taskroomctl) isn't available. Hotkeys and the tray icon still work.
+ja: コマンド ラインからの操作（taskroomctl）は使えません。ショートカットと通知領域のアイコンは使えます。
+ko: 명령줄 제어(taskroomctl)를 쓸 수 없습니다. 단축키와 트레이는 그대로 작동합니다.
+th: ใช้คำสั่งทางบรรทัดคำสั่ง (taskroomctl) ไม่ได้ คีย์ลัดและไอคอนถาดระบบยังใช้ได้ตามปกติ
+
+zh: 找不到看护进程 TaskRoom.Watchdog.exe。TaskRoom Free 照常工作，但如果它被强行结束，要等下次启动才能放回窗口。
+en: The watchdog TaskRoom.Watchdog.exe is missing. TaskRoom Free works as usual, but if it is force-closed, hidden windows come back only when it starts again.
+ja: 見守りプロセス TaskRoom.Watchdog.exe が見つかりません。TaskRoom Free は通常どおり動きますが、強制終了された場合、隠れたウィンドウが戻るのは次の起動時になります。
+ko: 감시 프로세스 TaskRoom.Watchdog.exe를 찾을 수 없습니다. TaskRoom Free는 평소처럼 작동하지만, 강제로 종료되면 다음에 시작할 때에야 숨겨진 창이 돌아옵니다.
+th: ไม่พบตัวเฝ้าดูแล TaskRoom.Watchdog.exe TaskRoom Free ยังทำงานตามปกติ แต่ถ้าถูกบังคับปิด หน้าต่างที่ซ่อนจะกลับมาเมื่อเปิดครั้งถัดไป
+
+zh: 看护进程反复退出，已停止重启它。TaskRoom Free 照常工作，但如果它被强行结束，要等下次启动才能放回窗口。
+en: The watchdog kept closing and won't be restarted. TaskRoom Free works as usual, but if it is force-closed, hidden windows come back only when it starts again.
+ja: 見守りプロセスが何度も終了したため、再起動をやめました。TaskRoom Free は通常どおり動きますが、強制終了された場合、隠れたウィンドウが戻るのは次の起動時になります。
+ko: 감시 프로세스가 계속 종료되어 더 이상 다시 시작하지 않습니다. TaskRoom Free는 평소처럼 작동하지만, 강제로 종료되면 다음에 시작할 때에야 숨겨진 창이 돌아옵니다.
+th: ตัวเฝ้าดูแลปิดไปหลายครั้ง จึงไม่เปิดใหม่อีก TaskRoom Free ยังทำงานตามปกติ แต่ถ้าถูกบังคับปิด หน้าต่างที่ซ่อนจะกลับมาเมื่อเปิดครั้งถัดไป
+
+zh: 看护进程没能启动。TaskRoom Free 照常工作，但如果它被强行结束，要等下次启动才能放回窗口。
+en: The watchdog couldn't start. TaskRoom Free works as usual, but if it is force-closed, hidden windows come back only when it starts again.
+ja: 見守りプロセスを起動できませんでした。TaskRoom Free は通常どおり動きますが、強制終了された場合、隠れたウィンドウが戻るのは次の起動時になります。
+ko: 감시 프로세스를 시작하지 못했습니다. TaskRoom Free는 평소처럼 작동하지만, 강제로 종료되면 다음에 시작할 때에야 숨겨진 창이 돌아옵니다.
+th: เปิดตัวเฝ้าดูแลไม่ได้ TaskRoom Free ยังทำงานตามปกติ แต่ถ้าถูกบังคับปิด หน้าต่างที่ซ่อนจะกลับมาเมื่อเปิดครั้งถัดไป
+
+zh: 看护进程停了
+en: The watchdog stopped
+ja: 見守りプロセスが止まりました
+ko: 감시 프로세스가 멈췄습니다
+th: ตัวเฝ้าดูแลหยุดทำงาน
+
+zh: Windows 有多桌面，可是你用起来了吗？
+en: Windows has virtual desktops. Do you actually use them?
+ja: Windows の仮想デスクトップ、使えていますか？
+ko: Windows 가상 데스크톱, 잘 쓰고 있나요?
+th: Windows มีเดสก์ท็อปหลายหน้า แต่คุณได้ใช้จริงไหม
+
+zh: 挪个窗口，要先打开任务视图再拖过去。想跳到第四个桌面，快捷键只能一个一个翻。平时看屏幕，也不知道自己在哪个桌面。
+en: To move a window, you open Task View and drag it. To reach the fourth desktop, the shortcut steps through one at a time. And nothing on screen tells you which desktop you're on.
+ja: ウィンドウを移すには、タスク ビューを開いてドラッグ。4 番目のデスクトップへ行くには、ショートカットで 1 つずつ。しかも、いまどのデスクトップにいるのか画面からはわかりません。
+ko: 창을 옮기려면 작업 보기를 열어 끌어야 합니다. 네 번째 데스크톱으로 가려면 단축키로 하나씩 넘겨야 합니다. 게다가 지금 어느 데스크톱에 있는지 화면만 봐서는 알 수 없습니다.
+th: จะย้ายหน้าต่างก็ต้องเปิดมุมมองงานแล้วลาก จะไปเดสก์ท็อปที่สี่ก็ต้องกดคีย์ลัดเลื่อนไปทีละหน้า แถมบนหน้าจอก็ไม่บอกว่าตอนนี้อยู่เดสก์ท็อปไหน
+
+zh: 有了 TaskRoom Free，这些都只要按一下键，或者看一眼。
+en: With TaskRoom Free, each of these takes one key press or one glance.
+ja: TaskRoom Free なら、どれもキーをひと押し、またはひと目で済みます。
+ko: TaskRoom Free에서는 모두 키 한 번, 또는 한눈에 끝납니다.
+th: TaskRoom Free ทำให้ทุกอย่างนี้จบด้วยการกดครั้งเดียว หรือแค่เหลือบมอง
+
+zh: 花 1 分钟试一下
+en: Try it in 1 minute
+ja: 1 分で試してみる
+ko: 1분 동안 해 보기
+th: ลองใช้ใน 1 นาที
+
+zh: 先不用，直接开始
+en: Skip and start
+ja: スキップして使い始める
+ko: 건너뛰고 시작
+th: ข้ามแล้วเริ่มใช้เลย
+
+zh: 你手上正在忙什么？
+en: What are you working on?
+ja: いま何をしていますか？
+ko: 지금 무슨 일을 하고 계신가요?
+th: ตอนนี้คุณกำลังทำอะไรอยู่
+
+zh: 给它一个自己的桌面。现在开着的窗口都留在原处，不会关掉。
+en: Give it a desktop of its own. The windows you have open stay where they are and won't be closed.
+ja: その作業専用のデスクトップを作りましょう。開いているウィンドウは元の場所に残り、閉じることはありません。
+ko: 그 일만을 위한 데스크톱을 만들어 보세요. 지금 열린 창은 제자리에 남고 닫히지 않습니다.
+th: ให้งานนี้มีเดสก์ท็อปของตัวเอง หน้าต่างที่เปิดอยู่จะยังอยู่ที่เดิมและไม่ถูกปิด
+
+zh: 建好，带我过去
+en: Create it and go there
+ja: 作って移動する
+ko: 만들고 이동하기
+th: สร้างแล้วพาไป
+
+zh: 你到了「{0}」
+en: You're on “{0}”
+ja: 「{0}」に来ました
+ko: ‘{0}’에 왔습니다
+th: คุณอยู่ที่ “{0}” แล้ว
+
+zh: 刚才的窗口都还在原来的桌面。
+en: Your windows are still on the desktop you came from.
+ja: さっきのウィンドウは、元のデスクトップにそのままあります。
+ko: 아까 쓰던 창은 원래 데스크톱에 그대로 있습니다.
+th: หน้าต่างเมื่อกี้ยังอยู่ที่เดสก์ท็อปเดิม
+
+zh: 点下面的按钮回去看看。
+en: Click the button below to go back and see.
+ja: 下のボタンで戻って確かめてみましょう。
+ko: 아래 단추를 눌러 돌아가 확인해 보세요.
+th: คลิกปุ่มด้านล่างเพื่อกลับไปดู
+
+zh: 按这个键回去看看，再按一次又过来：
+en: Press these keys to go back and see. Press them again to return:
+ja: このキーで戻って確かめてみましょう。もう一度押すとここに来ます：
+ko: 이 키로 돌아가 확인해 보세요. 다시 누르면 여기로 옵니다:
+th: กดปุ่มนี้เพื่อกลับไปดู กดอีกครั้งเพื่อกลับมาที่นี่:
+
+zh: 只记住这一个，就够用了。
+en: If you only remember one thing, make it this one.
+ja: 覚えるのは、これ 1 つで大丈夫です。
+ko: 이것 하나만 기억해도 충분합니다.
+th: จำแค่ปุ่มนี้ปุ่มเดียวก็พอ
+
+zh: 按不了？点这里切换
+en: Can't press them? Click here to switch
+ja: 押せないときは、ここをクリックして切り替え
+ko: 누르기 어렵다면 여기를 클릭해 전환
+th: กดไม่ได้ใช่ไหม คลิกที่นี่เพื่อสลับ
+
+zh: 把一个窗口送到「{0}」
+en: Send a window to “{0}”
+ja: ウィンドウを「{0}」へ送る
+ko: 창 하나를 ‘{0}’(으)로 보내기
+th: ส่งหน้าต่างหนึ่งไปที่ “{0}”
+
+zh: 先按 {0} 回到原来的桌面，那里才有窗口。
+en: First press {0} to go back to the other desktop. Your windows are there.
+ja: まず {0} で元のデスクトップに戻ってください。ウィンドウはそちらにあります。
+ko: 먼저 {0} 키로 원래 데스크톱에 돌아가세요. 창은 거기에 있습니다.
+th: กด {0} เพื่อกลับไปเดสก์ท็อปเดิมก่อน หน้าต่างของคุณอยู่ที่นั่น
+
+zh: 先切回原来的桌面，那里才有窗口。
+en: First go back to the other desktop. Your windows are there.
+ja: まず元のデスクトップに戻ってください。ウィンドウはそちらにあります。
+ko: 먼저 원래 데스크톱으로 돌아가세요. 창은 거기에 있습니다.
+th: กลับไปเดสก์ท็อปเดิมก่อน หน้าต่างของคุณอยู่ที่นั่น
+
+zh: 跳过这一步
+en: Skip this step
+ja: この手順をスキップ
+ko: 이 단계 건너뛰기
+th: ข้ามขั้นนี้
+
+zh: 点一下要送走的窗口，再按刚才的键，多加一个 Shift：
+en: Click the window you want to send, then press the same keys plus Shift:
+ja: 送りたいウィンドウをクリックして、さっきのキーに Shift を足して押します：
+ko: 보낼 창을 클릭한 다음, 방금 쓴 키에 Shift를 더해 누르세요:
+th: คลิกหน้าต่างที่จะส่ง แล้วกดปุ่มเดิมโดยเพิ่ม Shift:
+
+zh: 点一下要送走的窗口，再按：
+en: Click the window you want to send, then press:
+ja: 送りたいウィンドウをクリックして、このキーを押します：
+ko: 보낼 창을 클릭한 다음 이 키를 누르세요:
+th: คลิกหน้าต่างที่จะส่ง แล้วกด:
+
+zh: 下一步
+en: Next
+ja: 次へ
+ko: 다음
+th: ถัดไป
+
+zh: 撤销
+en: Undo
+ja: 元に戻す
+ko: 되돌리기
+th: เลิกทำ
+
+zh: 学会了。忘了也没关系
+en: That's it. It's fine if you forget
+ja: これで完了。忘れても大丈夫です
+ko: 이제 다 됐습니다. 잊어버려도 괜찮아요
+th: เรียบร้อย ถ้าลืมก็ไม่เป็นไร
+
+zh: 屏幕角落的小标签一直写着你在哪个桌面。
+en: The small label in the corner of the screen always shows which desktop you're on.
+ja: 画面の隅の小さなラベルに、いまいるデスクトップがいつも表示されます。
+ko: 화면 구석의 작은 라벨이 지금 어느 데스크톱인지 항상 알려 줍니다.
+th: ป้ายเล็ก ๆ ที่มุมหน้าจอบอกเสมอว่าคุณอยู่เดสก์ท็อปไหน
+
+zh: 长按 Ctrl+Shift，屏幕角落会写出你在哪个桌面。
+en: Hold Ctrl+Shift and the corner of the screen shows which desktop you're on.
+ja: Ctrl+Shift を長押しすると、画面の隅にいまいるデスクトップが表示されます。
+ko: Ctrl+Shift를 길게 누르면 화면 구석에 지금 어느 데스크톱인지 표시됩니다.
+th: กด Ctrl+Shift ค้าง มุมหน้าจอจะบอกว่าคุณอยู่เดสก์ท็อปไหน
+
+zh: 按 {0}，或者再点一次开始菜单里的 TaskRoom Free，会列出全部桌面。
+en: Press {0}, or click TaskRoom Free in the Start menu again, to see all your desktops.
+ja: {0} を押すか、スタート メニューの TaskRoom Free をもう一度クリックすると、すべてのデスクトップが表示されます。
+ko: {0} 키를 누르거나 시작 메뉴의 TaskRoom Free를 다시 클릭하면 모든 데스크톱이 나옵니다.
+th: กด {0} หรือคลิก TaskRoom Free ในเมนูเริ่มอีกครั้ง เพื่อดูเดสก์ท็อปทั้งหมด
+
+zh: 再点一次开始菜单里的 TaskRoom Free，会列出全部桌面。
+en: Click TaskRoom Free in the Start menu again to see all your desktops.
+ja: スタート メニューの TaskRoom Free をもう一度クリックすると、すべてのデスクトップが表示されます。
+ko: 시작 메뉴의 TaskRoom Free를 다시 클릭하면 모든 데스크톱이 나옵니다.
+th: คลิก TaskRoom Free ในเมนูเริ่มอีกครั้ง เพื่อดูเดสก์ท็อปทั้งหมด
+
+zh: 开始用
+en: Start using TaskRoom Free
+ja: 使い始める
+ko: 시작하기
+th: เริ่มใช้งาน
+
+zh: 例如：写报告
+en: For example: Write report
+ja: 例：レポートを書く
+ko: 예: 보고서 쓰기
+th: เช่น เขียนรายงาน
+
+zh: TaskRoom Free 设置
+en: TaskRoom Free Settings
+ja: TaskRoom Free の設定
+ko: TaskRoom Free 설정
+th: การตั้งค่า TaskRoom Free
+
+zh: 打开设置文件
+en: Open settings file
+ja: 設定ファイルを開く
+ko: 설정 파일 열기
+th: เปิดไฟล์การตั้งค่า
+
+zh: 重新加载
+en: Reload
+ja: 再読み込み
+ko: 다시 불러오기
+th: โหลดใหม่
+
+zh: 快捷键
+en: Hotkeys
+ja: ショートカット
+ko: 단축키
+th: คีย์ลัด
+
+zh: 点右边的框，再按新的快捷键，马上生效。被别的程序占用的会告诉你。
+en: Click a box on the right and press the new keys. They work right away, and you'll be told if another program has taken them.
+ja: 右の枠をクリックして新しいキーを押すと、すぐに使えます。ほかのプログラムが使っているときはお知らせします。
+ko: 오른쪽 칸을 클릭하고 새 키를 누르면 바로 적용됩니다. 다른 프로그램이 쓰고 있으면 알려 드립니다.
+th: คลิกช่องทางขวาแล้วกดคีย์ลัดใหม่ ใช้ได้ทันที ถ้าโปรแกรมอื่นใช้อยู่จะแจ้งให้ทราบ
+
+zh: 使用角标
+en: Use the desktop label
+ja: ラベルを使う
+ko: 데스크톱 라벨 사용
+th: ใช้ป้ายชื่อเดสก์ท็อป
+
+zh: 屏幕角落的小标签，告诉你现在在哪个桌面
+en: A small label in the corner of the screen that shows which desktop you're on
+ja: いまいるデスクトップを画面の隅に小さく表示します
+ko: 지금 어느 데스크톱인지 화면 구석에 작게 표시합니다
+th: ป้ายเล็ก ๆ ที่มุมหน้าจอ บอกว่าคุณอยู่เดสก์ท็อปไหน
+
+zh: 左上角
+en: Top left
+ja: 左上
+ko: 왼쪽 위
+th: ซ้ายบน
+
+zh: 上边中间
+en: Top center
+ja: 上中央
+ko: 위쪽 가운데
+th: กลางบน
+
+zh: 右上角
+en: Top right
+ja: 右上
+ko: 오른쪽 위
+th: ขวาบน
+
+zh: 左下角
+en: Bottom left
+ja: 左下
+ko: 왼쪽 아래
+th: ซ้ายล่าง
+
+zh: 下边中间
+en: Bottom center
+ja: 下中央
+ko: 아래쪽 가운데
+th: กลางล่าง
+
+zh: 右下角
+en: Bottom right
+ja: 右下
+ko: 오른쪽 아래
+th: ขวาล่าง
+
+zh: 位置
+en: Position
+ja: 位置
+ko: 위치
+th: ตำแหน่ง
+
+zh: 右边是你的屏幕，点一下放在哪里
+en: This is your screen. Click where the label should go
+ja: 右の図は画面です。表示する場所をクリックしてください
+ko: 오른쪽 그림이 화면입니다. 표시할 곳을 클릭하세요
+th: ภาพทางขวาคือหน้าจอของคุณ คลิกตำแหน่งที่ต้องการ
+
+zh: 0.5 秒
+en: 0.5 s
+ja: 0.5 秒
+ko: 0.5초
+th: 0.5 วิ
+
+zh: 0.8 秒
+en: 0.8 s
+ja: 0.8 秒
+ko: 0.8초
+th: 0.8 วิ
+
+zh: 1.2 秒
+en: 1.2 s
+ja: 1.2 秒
+ko: 1.2초
+th: 1.2 วิ
+
+zh: 一直显示
+en: Always on
+ja: 常に表示
+ko: 항상 표시
+th: แสดงตลอด
+
+zh: 长按多久
+en: When to show it
+ja: 表示のしかた
+ko: 표시 방법
+th: วิธีแสดง
+
+zh: 长按 Ctrl+Shift 出现，再长按收起
+en: Hold Ctrl+Shift this long to show or hide it
+ja: Ctrl+Shift をこの時間長押しすると、表示／非表示を切り替えます
+ko: Ctrl+Shift를 이만큼 길게 누르면 나타나거나 사라집니다
+th: กด Ctrl+Shift ค้างนานเท่านี้เพื่อแสดงหรือซ่อน
+
+zh: 其他
+en: Other
+ja: その他
+ko: 기타
+th: อื่น ๆ
+
+zh: 语言
+en: Language
+ja: 言語
+ko: 언어
+th: ภาษา
+
+zh: 登录 Windows 后 TaskRoom Free 自己启动
+en: TaskRoom Free starts by itself when you sign in to Windows
+ja: Windows にサインインすると TaskRoom Free が自動で起動します
+ko: Windows에 로그인하면 TaskRoom Free가 자동으로 시작됩니다
+th: TaskRoom Free เริ่มเองเมื่อคุณลงชื่อเข้าใช้ Windows
+
+zh: 记下哪个程序跳到最前面
+en: Record which program comes to the front
+ja: 前面に出たプログラムを記録する
+ko: 앞으로 나온 프로그램 기록
+th: บันทึกว่าโปรแกรมใดขึ้นมาด้านหน้า
+
+zh: 窗口突然变了时，在托盘菜单里能查到是谁。只记程序名，不记窗口标题
+en: When the window suddenly changes, the tray menu tells you what did it. Only program names, never window titles
+ja: ウィンドウが急に変わったとき、通知領域メニューで原因を確認できます。記録するのはプログラム名だけで、タイトルは記録しません
+ko: 창이 갑자기 바뀌었을 때 트레이 메뉴에서 원인을 볼 수 있습니다. 프로그램 이름만 기록하고 창 제목은 기록하지 않습니다
+th: เมื่อหน้าต่างเปลี่ยนกะทันหัน ดูสาเหตุได้ในเมนูถาดระบบ บันทึกเฉพาะชื่อโปรแกรม ไม่บันทึกชื่อหน้าต่าง
+
+zh: 结束引导
+en: Close the tour
+ja: ガイドを閉じる
+ko: 안내 닫기
+th: ปิดคำแนะนำ
+
+zh: 工作
+en: Work
+ja: 仕事
+ko: 업무
+th: งาน
+
+zh: 学习
+en: Study
+ja: 勉強
+ko: 공부
+th: เรียน
+
+zh: 私事
+en: Personal
+ja: プライベート
+ko: 개인
+th: ส่วนตัว
+
+zh: 打开切换框（{0}），选中「{1}」，按 Shift+Enter。
+en: Open the switcher ({0}), select “{1}” and press Shift+Enter.
+ja: 切り替え画面（{0}）を開き、「{1}」を選んで Shift+Enter を押します。
+ko: 전환 창({0})을 열고 ‘{1}’을(를) 선택한 다음 Shift+Enter를 누르세요.
+th: เปิดหน้าต่างสลับ ({0}) เลือก “{1}” แล้วกด Shift+Enter
+
+zh: 「{0}」
+en: “{0}”
+ja: 「{0}」
+ko: ‘{0}’
+th: “{0}”
+
+zh: 【{0}】
+en: [{0}]
+ja: 【{0}】
+ko: [{0}]
+th: [{0}]
+
+zh: {0}　（{1}/{2}）
+en: {0}  ({1}/{2})
+ja: {0}　（{1}/{2}）
+ko: {0}  ({1}/{2})
+th: {0}  ({1}/{2})
+
+zh: {0}（{1}，{2}）
+en: {0} ({1}, {2})
+ja: {0}（{1}、{2}）
+ko: {0}({1}, {2})
+th: {0} ({1}, {2})
+
+zh: 、
+en: , 
+ja: 、
+ko: , 
+th: , 
+
+zh: 。
+en: .
+ja: 。
+ko: .
+th: 
+
+zh: 托盘图标
+en: tray icon
+ja: 通知領域のアイコン
+ko: 트레이 아이콘
+th: ไอคอนถาดระบบ
+
+zh: 收起的窗口
+en: Put away
+ja: しまったウィンドウ
+ko: 치워 둔 창
+th: หน้าต่างที่เก็บไว้
+
+zh: 收起了 {0} 个窗口，也静音了。
+en: Put away {0} {0#window|windows} and muted the sound.
+ja: ウィンドウ {0} 個をしまい、音も消しました。
+ko: 창 {0}개를 치우고 소리도 껐습니다.
+th: เก็บหน้าต่าง {0} บานและปิดเสียงแล้ว
+
+zh: 现在没有窗口要收。已经静音，之后打开的窗口也会收起。
+en: There are no windows to put away right now. The sound is muted, and any window you open later is put away too.
+ja: いましまうウィンドウはありません。音は消しました。あとで開いたウィンドウもしまいます。
+ko: 지금 치울 창이 없습니다. 소리는 껐고, 나중에 여는 창도 치웁니다.
+th: ตอนนี้ไม่มีหน้าต่างให้เก็บ ปิดเสียงแล้ว และหน้าต่างที่เปิดทีหลังจะถูกเก็บด้วย
+
+zh: 有 {0} 个 Windows 不让挪，还在原来的地方。
+en: Windows didn't allow moving {0}, so {0#it is|they are} still where {0#it was|they were}.
+ja: {0} 個は Windows が移動を許可しないため、元の場所に残っています。
+ko: {0}개는 Windows가 이동을 허용하지 않아 원래 자리에 그대로 있습니다.
+th: Windows ไม่ให้ย้าย {0} หน้าต่าง จึงยังอยู่ที่เดิม
+
+zh: 收起来了
+en: Put away
+ja: しまいました
+ko: 치웠습니다
+th: เก็บแล้ว
+
+zh: 再按 {0} 放回来。
+en: Press {0} again to bring everything back.
+ja: もう一度 {0} を押すと元に戻ります。
+ko: {0}을(를) 다시 누르면 되돌아옵니다.
+th: กด {0} อีกครั้งเพื่อนำกลับมา
+
+zh: 在托盘菜单里可以放回来。
+en: Use the tray menu to bring everything back.
+ja: 通知領域メニューから元に戻せます。
+ko: 트레이 메뉴에서 되돌릴 수 있습니다.
+th: นำกลับมาได้จากเมนูถาดระบบ
+
+zh: 放回来了
+en: Back again
+ja: 元に戻しました
+ko: 되돌렸습니다
+th: นำกลับมาแล้ว
+
+zh: 声音打开了。
+en: The sound is on again.
+ja: 音も元に戻しました。
+ko: 소리도 다시 켰습니다.
+th: เปิดเสียงแล้ว
+
+zh: 还在共享屏幕，清场结束后窗口再回来。
+en: The desktop is still cleared for sharing. The windows come back when you end that.
+ja: まだ画面共有のために片付けています。それを終えるとウィンドウが戻ります。
+ko: 아직 화면 공유를 위해 치워 둔 상태입니다. 끝내면 창이 돌아옵니다.
+th: เดสก์ท็อปยังโล่งไว้สำหรับแชร์หน้าจอ หน้าต่างจะกลับมาเมื่อเลิกใช้โหมดนั้น
+
+zh: {0} 个窗口回到了原来的桌面。
+en: {0} {0#window is|windows are} back on {0#its|their} original desktop.
+ja: ウィンドウ {0} 個が元のデスクトップに戻りました。
+ko: 창 {0}개가 원래 데스크톱으로 돌아왔습니다.
+th: {0} หน้าต่างกลับไปที่เดสก์ท็อปเดิมแล้ว
+
+zh: 不想让别人看到的程序
+en: Programs to keep private
+ja: 人に見せたくないプログラム
+ko: 남에게 보이고 싶지 않은 프로그램
+th: โปรแกรมที่ไม่อยากให้คนอื่นเห็น
+
+zh: 勾上的程序，按 {0} 会把窗口全部收起并静音，再按一次放回来。
+en: Press {0} to put away every window of the ticked programs and mute them. Press it again to bring them back.
+ja: {0} を押すと、チェックしたプログラムのウィンドウをすべてしまい、音も消します。もう一度押すと元に戻ります。
+ko: {0}을(를) 누르면 선택한 프로그램의 창을 모두 치우고 소리도 끕니다. 다시 누르면 되돌아옵니다.
+th: กด {0} เพื่อเก็บทุกหน้าต่างของโปรแกรมที่เลือกและปิดเสียง กดอีกครั้งเพื่อนำกลับมา
+
+zh: 勾上的程序，在托盘菜单里可以把窗口全部收起并静音。
+en: Use the tray menu to put away every window of the ticked programs and mute them.
+ja: 通知領域メニューから、チェックしたプログラムのウィンドウをすべてしまい、音も消せます。
+ko: 트레이 메뉴에서 선택한 프로그램의 창을 모두 치우고 소리도 끌 수 있습니다.
+th: ใช้เมนูถาดระบบเพื่อเก็บทุกหน้าต่างของโปรแกรมที่เลือกและปิดเสียง
+
+zh: 共享屏幕前清场时，它们也会一起收起。
+en: They are also put away when you clear the desktop for screen sharing.
+ja: 画面共有の前に片付けるときも、一緒にしまいます。
+ko: 화면 공유 전에 정리할 때도 함께 치웁니다.
+th: โปรแกรมเหล่านี้จะถูกเก็บด้วยเมื่อเคลียร์เดสก์ท็อปก่อนแชร์หน้าจอ
+
+zh: 没有找到程序。先打开它的窗口，它就会出现在这里。
+en: No programs found. Open a window of the program first and it shows up here.
+ja: プログラムが見つかりません。先にそのウィンドウを開くと、ここに表示されます。
+ko: 프로그램을 찾지 못했습니다. 먼저 그 프로그램의 창을 열면 여기에 나타납니다.
+th: ไม่พบโปรแกรม เปิดหน้าต่างของโปรแกรมก่อน แล้วจะแสดงที่นี่
+
+zh: 放回来
+en: Bring back
+ja: 元に戻す
+ko: 되돌리기
+th: นำกลับมา
+
+zh: 现在收起
+en: Put away now
+ja: いましまう
+ko: 지금 치우기
+th: เก็บเลย
+
+zh: 现在没有打开
+en: Not open now
+ja: いまは開いていません
+ko: 지금은 열려 있지 않음
+th: ตอนนี้ไม่ได้เปิดอยู่
+
+zh: 应用商店的应用共用一个外框程序，分不清是哪一个，不能单独收起。
+en: Store apps share one host program, so TaskRoom Free can't tell them apart and can't put away just one.
+ja: ストア アプリは共通のプログラムの中で動くため、どのアプリか区別できず、1 つだけしまうことはできません。
+ko: 스토어 앱은 하나의 공용 프로그램 안에서 실행되어 서로 구분할 수 없으므로 하나만 치울 수 없습니다.
+th: แอปจาก Store ทำงานในโปรแกรมกลางเดียวกัน จึงแยกไม่ออกว่าเป็นแอปไหน และเก็บเพียงแอปเดียวไม่ได้
+
+zh: 刚打开的窗口也收起了。
+en: The window that just opened was put away too.
+ja: いま開いたウィンドウもしまいました。
+ko: 방금 열린 창도 치웠습니다.
+th: หน้าต่างที่เพิ่งเปิดก็ถูกเก็บด้วย
+
+zh: 要给别人看哪个窗口？
+en: Which window do you want to show?
+ja: どのウィンドウを見せますか？
+ko: 어떤 창을 보여 줄까요?
+th: จะให้คนอื่นเห็นหน้าต่างไหน
+
+zh: 先点一下它，再按快捷键。
+en: Click it first, then press the hotkey.
+ja: 先にクリックしてから、ショートカットを押してください。
+ko: 먼저 그 창을 클릭한 다음 단축키를 누르세요.
+th: คลิกหน้าต่างนั้นก่อน แล้วกดคีย์ลัด
+
+zh: 清场了
+en: Ready to share
+ja: 共有の準備ができました
+ko: 공유할 준비가 되었습니다
+th: พร้อมแชร์หน้าจอแล้ว
+
+zh: 收起了 {0} 个窗口。
+en: Put away {0} {0#window|windows}.
+ja: ウィンドウ {0} 個をしまいました。
+ko: 창 {0}개를 치웠습니다.
+th: เก็บ {0} หน้าต่างแล้ว
+
+zh: 这个桌面上没有别的窗口要收。
+en: There are no other windows to put away on this desktop.
+ja: このデスクトップに、ほかにしまうウィンドウはありません。
+ko: 이 데스크톱에는 치울 다른 창이 없습니다.
+th: เดสก์ท็อปนี้ไม่มีหน้าต่างอื่นให้เก็บ
+
+zh: 要留几个窗口：在托盘菜单里选「共享屏幕前清场…」。
+en: To keep several windows, choose “Clear for screen sharing…” in the tray menu.
+ja: 複数のウィンドウを残すときは、通知領域メニューの「画面共有の前に片付ける…」を選びます。
+ko: 창을 여러 개 남기려면 트레이 메뉴에서 ‘화면 공유 전에 정리…’를 선택하세요.
+th: ถ้าจะเหลือหลายหน้าต่าง เลือก “เคลียร์ก่อนแชร์หน้าจอ…” ในเมนูถาดระบบ
+
+zh: 共享屏幕前清场
+en: Clear for screen sharing
+ja: 画面共有の前に片付ける
+ko: 화면 공유 전에 정리
+th: เคลียร์ก่อนแชร์หน้าจอ
+
+zh: 共享屏幕前清场…
+en: Clear for screen sharing…
+ja: 画面共有の前に片付ける…
+ko: 화면 공유 전에 정리…
+th: เคลียร์ก่อนแชร์หน้าจอ…
+
+zh: 勾上要给别人看的窗口，其他的先收起来。
+en: Tick the windows you want to show. The others are put away for now.
+ja: 見せたいウィンドウにチェックを付けてください。ほかはいったんしまいます。
+ko: 보여 줄 창을 선택하세요. 나머지는 잠시 치워 둡니다.
+th: เลือกหน้าต่างที่จะให้คนอื่นเห็น หน้าต่างอื่นจะถูกเก็บไว้ก่อน
+
+zh: 这个桌面上没有窗口。
+en: There are no windows on this desktop.
+ja: このデスクトップにウィンドウはありません。
+ko: 이 데스크톱에는 창이 없습니다.
+th: เดสก์ท็อปนี้ไม่มีหน้าต่าง
+
+zh: 全部收起
+en: Put all away
+ja: すべてしまう
+ko: 모두 치우기
+th: เก็บทั้งหมด
+
+zh: 只留这 {0} 个
+en: Keep only {0} {0#window|windows}
+ja: この {0} 個だけ残す
+ko: 이 {0}개만 남기기
+th: เหลือแค่ {0} หน้าต่างนี้
+
+zh: 一键收起
+en: Hide private programs
+ja: 見せたくないものをしまう
+ko: 한 번에 치우기
+th: เก็บในปุ่มเดียว
+
+zh: 清场
+en: Clear for sharing
+ja: 共有前に片付け
+ko: 공유 전 정리
+th: เคลียร์ก่อนแชร์
+
+zh: 便签
+en: Sticky note
+ja: 付箋
+ko: 메모
+th: โน้ต
+
+zh: 收起不想让别人看到的程序
+en: Put away private programs
+ja: 見せたくないプログラムをしまう
+ko: 보이고 싶지 않은 프로그램 치우기
+th: เก็บโปรแกรมที่ไม่อยากให้คนอื่นเห็น
+
+zh: 不想让别人看到的程序，窗口收起、声音关掉，再按一次放回来
+en: Put away and mute the programs you want to keep private. Press again to bring them back
+ja: 人に見せたくないプログラムのウィンドウをしまい、音も消します。もう一度押すと元に戻ります
+ko: 남에게 보이고 싶지 않은 프로그램의 창을 치우고 소리도 끕니다. 다시 누르면 되돌아옵니다
+th: เก็บหน้าต่างและปิดเสียงโปรแกรมที่ไม่อยากให้คนอื่นเห็น กดอีกครั้งเพื่อนำกลับมา
+
+zh: 只留当前窗口，其他的收起，再按一次放回来
+en: Keep only the current window and put the others away. Press again to bring them back
+ja: いまのウィンドウだけを残し、ほかをしまいます。もう一度押すと元に戻ります
+ko: 현재 창만 남기고 나머지를 치웁니다. 다시 누르면 되돌아옵니다
+th: เหลือแค่หน้าต่างปัจจุบันและเก็บที่เหลือ กดอีกครั้งเพื่อนำกลับมา
+
+zh: 给当前窗口的程序贴一张便签，以后打开它就出现
+en: Stick a note on the current program. It shows up whenever you use that program
+ja: いまのプログラムに付箋を貼ります。次からそのプログラムを開くと表示されます
+ko: 현재 프로그램에 메모를 붙입니다. 다음부터 그 프로그램을 열면 나타납니다
+th: ติดโน้ตไว้กับโปรแกรมปัจจุบัน เปิดโปรแกรมนั้นเมื่อไรโน้ตก็จะขึ้นมา
+
+zh: 请在设置里换一个
+en: Choose another one in Settings
+ja: 設定で別のものに変えてください
+ko: 설정에서 다른 것으로 바꾸세요
+th: เปลี่ยนเป็นคีย์อื่นในการตั้งค่า
+
+zh: 便签没有存上
+en: The note wasn't saved
+ja: 付箋を保存できませんでした
+ko: 메모를 저장하지 못했습니다
+th: บันทึกโน้ตไม่สำเร็จ
+
+zh: 便签要贴在一个窗口上
+en: A note needs a window to stick to
+ja: 付箋はウィンドウに貼ります
+ko: 메모는 창에 붙입니다
+th: โน้ตต้องติดไว้กับหน้าต่าง
+
+zh: 先点一下那个窗口，再按快捷键。
+en: Click the window first, then press the hotkey.
+ja: 先にそのウィンドウをクリックしてから、ショートカットを押してください。
+ko: 먼저 그 창을 클릭한 다음 단축키를 누르세요.
+th: คลิกหน้าต่างนั้นก่อน แล้วกดคีย์ลัด
+
+zh: 窗口回到了原位
+en: Windows are back in place
+ja: ウィンドウを元の位置に戻しました
+ko: 창이 제자리로 돌아왔습니다
+th: หน้าต่างกลับที่เดิมแล้ว
+
+zh: 显示器变了，{0} 个窗口放回了原来的位置。
+en: The displays changed. {0} {0#window was|windows were} put back where {0#it was|they were} before.
+ja: ディスプレイの構成が変わったので、ウィンドウ {0} 個を元の位置に戻しました。
+ko: 디스플레이가 바뀌어 창 {0}개를 원래 위치로 되돌렸습니다.
+th: จอภาพเปลี่ยนไป จึงนำ {0} หน้าต่างกลับไปที่ตำแหน่งเดิม
+
+zh: 还没有选程序
+en: No programs chosen yet
+ja: プログラムはまだ選んでいません
+ko: 아직 선택한 프로그램이 없습니다
+th: ยังไม่ได้เลือกโปรแกรม
+
+zh: 选了 {0} 个程序
+en: {0} {0#program|programs} chosen
+ja: {0} 個のプログラムを選んでいます
+ko: 프로그램 {0}개 선택됨
+th: เลือกไว้ {0} โปรแกรม
+
+zh: 按 {0}，它们的窗口收起并静音，再按一次放回来
+en: Press {0} to put away their windows and mute them. Press again to bring them back
+ja: {0} を押すとウィンドウをしまい、音も消します。もう一度押すと元に戻ります
+ko: {0}을(를) 누르면 창을 치우고 소리도 끕니다. 다시 누르면 되돌아옵니다
+th: กด {0} เพื่อเก็บหน้าต่างและปิดเสียง กดอีกครั้งเพื่อนำกลับมา
+
+zh: 在托盘菜单里收起，它们的窗口不见并静音
+en: Put them away from the tray menu. Their windows disappear and the sound is muted
+ja: 通知領域メニューからしまうと、ウィンドウが見えなくなり、音も消えます
+ko: 트레이 메뉴에서 치우면 창이 사라지고 소리도 꺼집니다
+th: เก็บได้จากเมนูถาดระบบ หน้าต่างจะหายไปและเสียงจะปิด
+
+zh: TaskRoom Free 意外退出了。收起的 {0} 个窗口没有丢，在另一个 Windows 桌面上（按 Win+Tab 能看到）。\n\n重新打开 TaskRoom Free，它们会回到原来的桌面。
+en: TaskRoom Free closed unexpectedly. The {0} {0#window|windows} you put away {0#is|are} safe on another Windows desktop (press Win+Tab to see it).\n\nOpen TaskRoom Free again and {0#it goes|they go} back to where {0#it was|they were}.
+ja: TaskRoom Free が予期せず終了しました。しまったウィンドウ {0} 個はなくなっていません。別の Windows デスクトップにあります（Win+Tab で確認できます）。\n\nTaskRoom Free をもう一度開くと、元のデスクトップに戻ります。
+ko: TaskRoom Free가 예기치 않게 종료되었습니다. 치워 둔 창 {0}개는 다른 Windows 데스크톱에 그대로 있습니다(Win+Tab을 누르면 보입니다).\n\nTaskRoom Free를 다시 열면 원래 데스크톱으로 돌아갑니다.
+th: TaskRoom Free ปิดไปโดยไม่คาดคิด หน้าต่างที่เก็บไว้ {0} บานยังอยู่ครบบนเดสก์ท็อป Windows อีกอัน (กด Win+Tab เพื่อดู)\n\nเปิด TaskRoom Free อีกครั้ง แล้วหน้าต่างจะกลับไปที่เดสก์ท็อปเดิม
+
+zh: 收成小标签
+en: Fold into a small tab
+ja: 小さくたたむ
+ko: 작게 접기
+th: ย่อเป็นแท็บเล็ก
+
+zh: 删除便签
+en: Delete the note
+ja: 付箋を削除
+ko: 메모 삭제
+th: ลบโน้ต
+
+zh: 写点什么…
+en: Write something…
+ja: メモを書く…
+ko: 내용을 입력하세요…
+th: เขียนอะไรสักหน่อย…
+
+zh: 再点一次 × 就删除，不能恢复。
+en: Click × again to delete it. This can't be undone.
+ja: もう一度 × をクリックすると削除します。元には戻せません。
+ko: ×를 한 번 더 클릭하면 삭제되며 복구할 수 없습니다.
+th: คลิก × อีกครั้งเพื่อลบ ลบแล้วกู้คืนไม่ได้
+
+zh: 展开便签
+en: Open the note
+ja: 付箋を開く
+ko: 메모 펼치기
+th: เปิดโน้ต
+
+zh: 不想让别人看到
+en: Private programs
+ja: 人に見せたくないもの
+ko: 남에게 보이고 싶지 않은 것
+th: สิ่งที่ไม่อยากให้คนอื่นเห็น
+
+zh: 选择…
+en: Choose…
+ja: 選択…
+ko: 선택…
+th: เลือก…
+
+zh: 显示器变了，窗口归位
+en: Put windows back when displays change
+ja: ディスプレイが変わったらウィンドウを元の位置に戻す
+ko: 디스플레이가 바뀌면 창을 제자리로
+th: คืนตำแหน่งหน้าต่างเมื่อจอภาพเปลี่ยน
+
+zh: 拔掉显示器再插回来，窗口回到原来的位置和大小
+en: Unplug a display and plug it in again: your windows return to their places and sizes
+ja: ディスプレイを外してつなぎ直すと、ウィンドウが元の位置と大きさに戻ります
+ko: 디스플레이를 뺐다가 다시 연결하면 창이 원래 위치와 크기로 돌아갑니다
+th: ถอดจอแล้วเสียบกลับ หน้าต่างจะกลับไปที่ตำแหน่งและขนาดเดิม
+
+zh: 列出全部桌面
+en: List all desktops
+ja: すべてのデスクトップを表示
+ko: 모든 데스크톱 보기
+th: แสดงเดสก์ท็อปทั้งหมด
+
+zh: 上一个 / 下一个桌面
+en: Previous / next desktop
+ja: 前 / 次のデスクトップ
+ko: 이전 / 다음 데스크톱
+th: เดสก์ท็อปก่อนหน้า / ถัดไป
+
+zh: 跳到第几个桌面
+en: Jump to that desktop
+ja: その番号のデスクトップへ
+ko: 그 번호의 데스크톱으로
+th: ไปเดสก์ท็อปหมายเลขนั้น
+
+zh: 把窗口送到上一次的桌面
+en: Send window to the last desktop
+ja: ウィンドウを直前のデスクトップへ送る
+ko: 창을 직전 데스크톱으로 보내기
+th: ส่งหน้าต่างไปเดสก์ท็อปที่ใช้ล่าสุด
+
+zh: 带窗口去上一个 / 下一个桌面
+en: Take window to previous / next desktop
+ja: ウィンドウと一緒に前 / 次のデスクトップへ
+ko: 창과 함께 이전 / 다음 데스크톱으로
+th: ไปเดสก์ท็อปก่อนหน้า / ถัดไปพร้อมหน้าต่าง
+
+zh: 给程序贴便签
+en: Stick a note on the program
+ja: プログラムに付箋を貼る
+ko: 프로그램에 메모 붙이기
+th: ติดโน้ตไว้กับโปรแกรม
+
+zh: 按住 {0}，再按
+en: Hold {0} and press
+ja: {0} を押しながら
+ko: {0} 누른 채로
+th: กด {0} ค้าง แล้วกด
+
+zh: 常用快捷键
+en: Hotkeys
+ja: よく使うショートカット
+ko: 자주 쓰는 단축키
+th: คีย์ลัดที่ใช้บ่อย
+
+zh: 先关掉，下次叫出角标时再出现
+en: Close for now. It comes back with the desktop label
+ja: いまは閉じる（次にラベルを表示すると、また出ます）
+ko: 지금은 닫기(다음에 라벨을 표시하면 다시 나타남)
+th: ปิดไว้ก่อน จะขึ้นมาอีกเมื่อแสดงป้ายชื่อครั้งหน้า
+
+zh: 快捷键便签（跟角标一起出现）
+en: Hotkey card (shown with the desktop label)
+ja: ショートカット一覧（ラベルと一緒に表示）
+ko: 단축키 카드(라벨과 함께 표시)
+th: การ์ดคีย์ลัด (แสดงพร้อมป้ายชื่อ)
+
+zh: 同时显示快捷键便签
+en: Also show the hotkey card
+ja: ショートカット一覧も表示する
+ko: 단축키 카드도 표시
+th: แสดงการ์ดคีย์ลัดด้วย
+
+zh: 常用快捷键列在屏幕右下角，可以拖到别处
+en: The hotkeys at the bottom right of the screen. Drag it anywhere you like
+ja: 画面の右下によく使うショートカットを表示します。ドラッグで動かせます
+ko: 자주 쓰는 단축키를 화면 오른쪽 아래에 보여 줍니다. 끌어서 옮길 수 있습니다
+th: แสดงคีย์ลัดที่ใช้บ่อยที่มุมขวาล่าง ลากไปไว้ที่อื่นได้
+
+zh: 便签的位置没有存上
+en: The position of the card was not saved
+ja: 一覧の位置を保存できませんでした
+ko: 카드 위치를 저장하지 못했습니다
+th: บันทึกตำแหน่งการ์ดไม่ได้
+
+zh: 快捷键便签没有改成
+en: The hotkey card was not changed
+ja: ショートカット一覧の設定を変更できませんでした
+ko: 단축키 카드 설정을 바꾸지 못했습니다
+th: เปลี่ยนการตั้งค่าการ์ดคีย์ลัดไม่ได้
+
+zh: 完整版
+en: Full version
+ja: フルバージョン
+ko: 정식 버전
+th: เวอร์ชันเต็ม
+
+zh: 完整版（微软商店）…
+en: Full version (Microsoft Store)…
+ja: フルバージョン（Microsoft Store）…
+ko: 정식 버전(Microsoft Store)…
+th: เวอร์ชันเต็ม (Microsoft Store)…
+
+zh: 一键开工：一次打开一个桌面要用的全部程序、文件夹和网页
+en: One-click start: opens a desktop's programs, folders and web pages all at once
+ja: ワンクリックで作業開始：デスクトップで使うプログラム、フォルダー、Web ページをまとめて開く
+ko: 한 번에 작업 시작: 데스크톱에서 쓰는 프로그램, 폴더, 웹 페이지를 한꺼번에 열기
+th: เริ่มงานในคลิกเดียว: เปิดโปรแกรม โฟลเดอร์ และหน้าเว็บทั้งหมดของเดสก์ท็อปพร้อมกัน
+
+zh: 桌面用时：自动记下每个桌面用了多久，按每小时收费算出金额，导出 Excel
+en: Hours: counts the time per desktop, works out amounts, exports to Excel
+ja: デスクトップごとの時間：使った時間を自動で記録し、1 時間あたりの料金から金額を計算、Excel に書き出し
+ko: 데스크톱별 사용 시간: 쓴 시간을 자동으로 기록하고, 시간당 요금으로 금액을 계산해 Excel로 내보내기
+th: เวลาที่ใช้แต่ละเดสก์ท็อป: บันทึกเวลาให้เอง คิดเงินตามค่าแรงต่อชั่วโมง และส่งออกเป็น Excel
+
+zh: 在微软商店里免费试用 30 天
+en: Try it free for 30 days in Microsoft Store
+ja: Microsoft Store で 30 日間無料で試す
+ko: Microsoft Store에서 30일 무료로 써 보기
+th: ทดลองใช้ฟรี 30 วันใน Microsoft Store
+
+zh: 完整版还能一键开工、自动记用时，设置的最下面有介绍。
+en: The full version adds one-click start and hours per desktop. See the end of Settings.
+ja: フルバージョンでは、ワンクリックで作業を始めたり、使った時間を自動で記録したりもできます。くわしくは設定のいちばん下にあります。
+ko: 정식 버전은 한 번에 작업을 시작하고 사용 시간도 자동으로 기록합니다. 설정 맨 아래에 설명이 있습니다.
+th: เวอร์ชันเต็มยังเริ่มงานได้ในคลิกเดียวและบันทึกเวลาที่ใช้ให้เอง ดูรายละเอียดได้ที่ด้านล่างสุดของการตั้งค่า
+
+zh: 一次打开一个桌面的全部程序和网页，是完整版的功能。设置的最下面有介绍。
+en: Opening a desktop's programs all at once is in the full version. See the end of Settings.
+ja: デスクトップのプログラムや Web ページをまとめて開く機能は、フルバージョンにあります。くわしくは設定のいちばん下にあります。
+ko: 데스크톱의 프로그램과 웹 페이지를 한꺼번에 여는 기능은 정식 버전에 있습니다. 설정 맨 아래에 설명이 있습니다.
+th: การเปิดโปรแกรมและหน้าเว็บทั้งหมดของเดสก์ท็อปพร้อมกันมีในเวอร์ชันเต็ม ดูรายละเอียดได้ที่ด้านล่างสุดของการตั้งค่า
+
+zh: 打不开微软商店。可以在浏览器里打开这一页：{0}
+en: Microsoft Store couldn't be opened. You can open this page in a browser: {0}
+ja: Microsoft Store を開けませんでした。ブラウザーで次のページを開いてください：{0}
+ko: Microsoft Store를 열지 못했습니다. 브라우저에서 이 페이지를 여세요: {0}
+th: เปิด Microsoft Store ไม่ได้ เปิดหน้านี้ในเบราว์เซอร์แทนได้: {0}
+
+zh: 完整版 TaskRoom 正在运行，所以 TaskRoom Free 没有启动。两个一起开会抢快捷键。\n\nTaskRoom Free 有的功能，完整版都有。想改用 TaskRoom Free：先右键完整版的托盘图标，选「退出」，再打开它。
+en: The full version of TaskRoom is running, so TaskRoom Free didn't start. If both run, they compete for the same hotkeys.\n\nThe full version has everything TaskRoom Free has. To use TaskRoom Free instead, right-click the tray icon of the full version, choose “Exit”, and open TaskRoom Free again.
+ja: TaskRoom のフルバージョンが実行中のため、TaskRoom Free は起動しませんでした。両方を同時に使うと、ショートカットの取り合いになります。\n\nTaskRoom Free の機能は、フルバージョンですべて使えます。TaskRoom Free を使うには、通知領域にあるフルバージョンのアイコンを右クリックして「終了」を選び、もう一度開いてください。
+ko: TaskRoom 정식 버전이 실행 중이어서 TaskRoom Free를 시작하지 않았습니다. 둘을 함께 실행하면 서로 단축키를 빼앗게 됩니다.\n\nTaskRoom Free의 기능은 정식 버전에 모두 있습니다. TaskRoom Free를 쓰려면 정식 버전의 트레이 아이콘을 마우스 오른쪽 단추로 클릭해 ‘종료’를 선택한 다음 다시 여세요.
+th: TaskRoom เวอร์ชันเต็มกำลังทำงานอยู่ TaskRoom Free จึงไม่ได้เริ่มทำงาน ถ้าเปิดพร้อมกันทั้งสองตัวจะแย่งคีย์ลัดกัน\n\nเวอร์ชันเต็มมีทุกอย่างที่ TaskRoom Free มี ถ้าอยากใช้ TaskRoom Free แทน ให้คลิกขวาที่ไอคอนของเวอร์ชันเต็มในถาดระบบ เลือก “ออก” แล้วเปิด TaskRoom Free อีกครั้ง
+
+zh: TaskRoom Free 还不支持这台电脑上的 Windows 版本，所以没有启动。你的窗口和桌面都没有动过。\n\n它靠 Windows 的虚拟桌面工作，Windows 更新后，有时它也要跟着更新。请到 github.com/taskroom-app/taskroom 看看有没有新版本。
+en: TaskRoom Free doesn't support the version of Windows on this computer yet, so it didn't start. Your windows and desktops haven't been changed.\n\nIt works with the virtual desktops in Windows, so after a Windows update it sometimes needs an update too. Please check github.com/taskroom-app/taskroom for a new version.
+ja: TaskRoom Free はこのパソコンの Windows のバージョンにまだ対応していないため、起動しませんでした。ウィンドウとデスクトップには何も変更していません。\n\nWindows の仮想デスクトップを利用しているため、Windows の更新後は TaskRoom Free の更新も必要になることがあります。github.com/taskroom-app/taskroom で新しいバージョンを確認してください。
+ko: TaskRoom Free가 이 컴퓨터의 Windows 버전을 아직 지원하지 않아 시작하지 않았습니다. 창과 데스크톱은 바뀌지 않았습니다.\n\nWindows의 가상 데스크톱을 사용하므로 Windows 업데이트 뒤에는 TaskRoom Free도 업데이트해야 할 때가 있습니다. github.com/taskroom-app/taskroom에서 새 버전을 확인하세요.
+th: TaskRoom Free ยังไม่รองรับ Windows รุ่นที่อยู่ในคอมพิวเตอร์นี้ จึงไม่ได้เริ่มทำงาน หน้าต่างและเดสก์ท็อปของคุณไม่มีอะไรเปลี่ยนแปลง\n\nโปรแกรมนี้ทำงานกับเดสก์ท็อปเสมือนของ Windows หลังอัปเดต Windows บางครั้งจึงต้องอัปเดตโปรแกรมด้วย โปรดตรวจหารุ่นใหม่ที่ github.com/taskroom-app/taskroom

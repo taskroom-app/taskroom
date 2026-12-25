@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>TaskRoom.Ctl</RootNamespace>
+    <AssemblyName>taskroomctl</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\TaskRoom.Win32\TaskRoom.Win32.csproj" />
+  </ItemGroup>
+
+</Project>

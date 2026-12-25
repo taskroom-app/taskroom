@@ -1,0 +1,58 @@
+name: Something does not work
+description: Report a bug, or a Windows update that TaskRoom Free does not support yet
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Chinese (可以用中文). For a security problem, please write to taskroomapp@outlook.com instead.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - It says that this version of Windows is not supported
+        - A window or desktop is not where it should be
+        - A hotkey does nothing, or does something else
+        - Installing, updating or uninstalling
+        - Wrong or missing translation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: If you can make it happen again, list the steps.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: Press Win+R and enter winver.
+      placeholder: 25H2, OS Build 26200.1234
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TaskRoom Free version
+      description: Right-click TaskRoomFree.exe, Properties, Details.
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: keyboard
+    attributes:
+      label: Keyboard layout and app language
+      description: Only for problems with hotkeys or text.
+      placeholder: German keyboard, app in English
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        In the tray menu, choose "Open data folder" and copy the lines from that time out of taskroom.log.
+        The log has no window titles, but it has names of programs you used and may contain folder paths. This page is public, so remove what you do not want to share.
+      render: text

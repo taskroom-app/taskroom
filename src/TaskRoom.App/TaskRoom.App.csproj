@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 托盘程序：切换框、快捷键、提示。WPF 做界面，托盘图标用 WinForms 的 NotifyIcon。 -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>TaskRoom.App</RootNamespace>
+    <AssemblyName>TaskRoomFree</AssemblyName>
+    <!-- 任务管理器和「启动应用」里显示的名字 -->
+    <AssemblyTitle>TaskRoom Free</AssemblyTitle>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>TaskRoom.App.Program</StartupObject>
+    <!-- WPF 程序的 DPI 只能在 manifest 里设置，这条 WinForms 建议不适用 -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+    <!-- .NET 自带文字（输入框右键的复制、粘贴等）。.NET 没有泰语，那里会显示英语。 -->
+    <SatelliteResourceLanguages>zh-Hans;ja;ko</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WinForms 只用来做托盘图标，不放进全局 using，免得和 WPF 的同名类型冲突。 -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskRoom.Core\TaskRoom.Core.csproj" />
+    <ProjectReference Include="..\TaskRoom.Win32\TaskRoom.Win32.csproj" />
+    <!-- 看护进程和 taskroomctl 放在 TaskRoomFree.exe 旁边 -->
+    <ProjectReference Include="..\TaskRoom.Watchdog\TaskRoom.Watchdog.csproj" />
+    <ProjectReference Include="..\..\tools\TaskRoom.Ctl\TaskRoom.Ctl.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskRoom.Localization\TaskRoom.Localization.csproj" />
+    <Using Include="TaskRoom.Localization" />
+    <Using Include="TaskRoom.Localization.Lang" Static="true" />
+  </ItemGroup>
+
+</Project>

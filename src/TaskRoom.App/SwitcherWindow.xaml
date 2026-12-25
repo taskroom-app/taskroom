@@ -1,0 +1,145 @@
+<Window x:Class="TaskRoom.App.SwitcherWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="TaskRoom Free"
+        WindowStyle="None" Topmost="True" ShowInTaskbar="False" ResizeMode="NoResize"
+        Width="580" SizeToContent="Height" WindowStartupLocation="Manual" UseLayoutRounding="True"
+        FontFamily="Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI" Foreground="{DynamicResource Fg}">
+    <Window.Resources>
+        <!-- 次要文字：平时灰，所在的行被选中（蓝底）时变白 -->
+        <Style x:Key="RowDim" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{DynamicResource Dim}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+            <Style.Triggers>
+                <Trigger Property="Text" Value="">
+                    <Setter Property="Visibility" Value="Collapsed"/>
+                </Trigger>
+                <DataTrigger Binding="{Binding IsSelected, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True">
+                    <Setter Property="Foreground" Value="{DynamicResource OnAccent}"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="RowChip" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource Chip}"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Chip}" Value="{x:Null}">
+                    <Setter Property="Visibility" Value="Collapsed"/>
+                </DataTrigger>
+                <DataTrigger Binding="{Binding IsSelected, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource OnAccentChip}"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="ItemStyle" TargetType="ListBoxItem">
+            <Setter Property="Foreground" Value="{DynamicResource Fg}"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Focusable" Value="False"/>
+            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border x:Name="Bd" Background="Transparent" CornerRadius="8" Padding="10,8,12,8">
+                            <ContentPresenter/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource Hover}"/>
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource Accent}"/>
+                                <Setter Property="Foreground" Value="{DynamicResource OnAccent}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- 细滚动条，没有箭头和底槽 -->
+        <Style TargetType="ScrollBar">
+            <Setter Property="Width" Value="8"/>
+            <Setter Property="MinWidth" Value="8"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ScrollBar">
+                        <Track x:Name="PART_Track" IsDirectionReversed="True">
+                            <Track.Thumb>
+                                <Thumb>
+                                    <Thumb.Template>
+                                        <ControlTemplate TargetType="Thumb">
+                                            <Border Background="{DynamicResource Dim}" Opacity="0.5" CornerRadius="3" Margin="1,0"/>
+                                        </ControlTemplate>
+                                    </Thumb.Template>
+                                </Thumb>
+                            </Track.Thumb>
+                        </Track>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <DataTemplate x:Key="HintTemplate">
+            <StackPanel Orientation="Horizontal" Margin="0,2,16,2">
+                <Border Background="{DynamicResource Chip}" CornerRadius="5" Padding="6,1,6,2" Margin="0,0,6,0" VerticalAlignment="Center">
+                    <TextBlock Text="{Binding Key}" Foreground="{DynamicResource Fg}" FontSize="11.5"/>
+                </Border>
+                <TextBlock Text="{Binding What}" Foreground="{DynamicResource Dim}" FontSize="12" VerticalAlignment="Center"/>
+            </StackPanel>
+        </DataTemplate>
+    </Window.Resources>
+
+    <StackPanel>
+        <TextBlock x:Name="HeadingText" FontSize="13" FontWeight="SemiBold" Margin="20,14,20,0" TextTrimming="CharacterEllipsis" Visibility="Collapsed"/>
+
+        <DockPanel Margin="20,13,20,13">
+            <Path DockPanel.Dock="Left" Data="M 7,1 A 6,6 0 1 1 6.99,1 M 11.4,11.4 L 16.5,16.5" Stroke="{DynamicResource Dim}" StrokeThickness="1.8"
+                  StrokeStartLineCap="Round" StrokeEndLineCap="Round" VerticalAlignment="Center" Margin="0,0,12,0"/>
+            <TextBlock x:Name="CurrentText" DockPanel.Dock="Right" Foreground="{DynamicResource Dim}" FontSize="12" VerticalAlignment="Center" Margin="12,0,0,0"/>
+            <Grid>
+                <TextBox x:Name="Input" FontSize="19" Padding="0,2" Foreground="{DynamicResource Fg}" CaretBrush="{DynamicResource Fg}"
+                         SelectionBrush="{DynamicResource Accent}" Background="Transparent" BorderThickness="0" VerticalContentAlignment="Center"/>
+                <TextBlock x:Name="Placeholder" IsHitTestVisible="False" FontSize="19" Foreground="{DynamicResource Dim}" Margin="3,0,0,1"
+                           VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+            </Grid>
+        </DockPanel>
+        <Border Height="1" Background="{DynamicResource Line}"/>
+
+        <ListBox x:Name="List" Margin="8" MaxHeight="380" Background="Transparent" BorderThickness="0" Padding="0"
+                 ItemContainerStyle="{StaticResource ItemStyle}" Focusable="False" HorizontalContentAlignment="Stretch"
+                 ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <DockPanel>
+                        <TextBlock DockPanel.Dock="Right" Text="{Binding Info}" Style="{StaticResource RowDim}" VerticalAlignment="Center" Margin="12,0,0,0"/>
+                        <Border DockPanel.Dock="Left" Style="{StaticResource RowChip}" MinWidth="22" Height="22" CornerRadius="6" Padding="4,0" Margin="0,0,12,0" VerticalAlignment="Center">
+                            <TextBlock Text="{Binding Chip}" FontSize="12.5" FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="{Binding Title}" FontSize="15" TextTrimming="CharacterEllipsis"/>
+                            <TextBlock Text="{Binding Note}" Style="{StaticResource RowDim}"/>
+                        </StackPanel>
+                    </DockPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <Border x:Name="MessageBar" Background="{DynamicResource Panel}" CornerRadius="8" Margin="12,0,12,10" Padding="10,7" Visibility="Collapsed">
+            <TextBlock x:Name="MessageText" FontSize="13" TextWrapping="Wrap"/>
+        </Border>
+
+        <Border BorderBrush="{DynamicResource Line}" BorderThickness="0,1,0,0" Padding="20,8,4,9">
+            <StackPanel>
+                <DockPanel>
+                    <ContentControl x:Name="MoreHint" DockPanel.Dock="Right" ContentTemplate="{StaticResource HintTemplate}" Focusable="False" VerticalAlignment="Top"/>
+                    <ItemsControl x:Name="Hints" ItemTemplate="{StaticResource HintTemplate}" Focusable="False">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel/>
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                    </ItemsControl>
+                </DockPanel>
+                <TextBlock x:Name="HintNote" Foreground="{DynamicResource Dim}" FontSize="12" TextWrapping="Wrap" Margin="0,5,16,1"/>
+            </StackPanel>
+        </Border>
+    </StackPanel>
+</Window>

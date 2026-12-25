@@ -1,0 +1,71 @@
+# Pushing a tag such as v1.1.0 builds the files and prepares a draft release. A person checks and publishes it.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      # The runner also has newer SDKs, and without this file the newest one would be used.
+      - name: Use the .NET 10 SDK
+        run: dotnet new globaljson --sdk-version 10.0.100 --roll-forward latestFeature
+      - name: Build
+        run: dotnet build TaskRoom.slnx -c Release -nologo
+      - name: Test
+        run: dotnet run --project tests/TaskRoom.Tests -c Release
+      - name: Install Inno Setup if the runner does not have it
+        shell: pwsh
+        run: |
+          $found = (Get-Command ISCC.exe -ErrorAction SilentlyContinue) -or
+            (Test-Path "${env:ProgramFiles(x86)}\Inno Setup*\ISCC.exe") -or (Test-Path "$env:ProgramFiles\Inno Setup*\ISCC.exe")
+          if (-not $found) {
+            choco install innosetup --yes --no-progress
+            if ($LASTEXITCODE -ne 0) { throw "choco failed ($LASTEXITCODE)" }
+          }
+      - name: Make the zip, the installer and the checksums
+        shell: pwsh
+        run: ./installer/build.ps1 -Version ($env:GITHUB_REF_NAME -replace '^v') -RequireInstaller
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release
+          path: |
+            dist/*.exe
+            dist/*.zip
+            dist/SHA256SUMS.txt
+            dist/RELEASE-NOTES.md
+          if-no-files-found: error
+
+  # The only job that may write to the repository. It runs no code from the repository.
+  draft:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: release
+          path: release
+      - name: Check the files and create the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd release
+          sha256sum --check SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "TaskRoom Free ${GITHUB_REF_NAME#v}" \
+            --notes-file RELEASE-NOTES.md TaskRoom-Free-*.exe TaskRoom-Free-*.zip SHA256SUMS.txt
