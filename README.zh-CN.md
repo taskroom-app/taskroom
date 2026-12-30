@@ -87,8 +87,6 @@ TaskRoom 用的就是 Windows 自己的桌面。`Win+Tab`、`Win+Ctrl+←/→` �
 
 **[在微软商店免费试用完整版 30 天](https://apps.microsoft.com/detail/9PJR2GKVZ3GF?cid=github)**
 
-*2026 年 12 月：完整版的公开版还在等微软审核。商店页面暂时打不开的话，过几天再试。*
-
 两个版本用的是同一批 Windows 桌面，所以换到哪一个，桌面和名字都在。留言、便签和设置各存各的，不会带过去。两个不要同时开，会抢快捷键：打开完整版之前，先退出 TaskRoom Free。忘了也没关系，TaskRoom Free 过几秒会自己退出，这时把完整版重新打开一次，它的快捷键就齐了。
 
 ## 安装

@@ -87,8 +87,6 @@ The price in other countries is shown in the Store.
 
 **[Try the full version free for 30 days in the Microsoft Store](https://apps.microsoft.com/detail/9PJR2GKVZ3GF?cid=github)**
 
-*December 2026: Microsoft is still reviewing the public release of the full version. If the Store page does not open yet, please try again in a few days.*
-
 Both versions use the same Windows desktops, so your desktops and their names are there in either one. Notes and settings are kept separately and do not move over. Run only one of them at a time, because they use the same hotkeys: exit TaskRoom Free before you start the full version. If you forget, TaskRoom Free exits by itself after a few seconds; restart the full version once so that it gets all its hotkeys.
 
 ## Install
